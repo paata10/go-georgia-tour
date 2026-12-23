@@ -1,0 +1,16 @@
+{
+  "name": "go-georgia-tour",
+  "version": "1.0.0",
+  "description": "Go Georgia Tour — Full-Stack website (Node.js + Express + PostgreSQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
