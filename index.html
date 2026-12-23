@@ -1,0 +1,3353 @@
+<!DOCTYPE html>
+<html lang="ka" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Georgia Tour — ტურები, ცხენის ტურები, კოტეჯები და ტრანსფერები საქართველოში</title>
+  <meta name="description" content="Go Georgia Tour — ინდივიდუალური და ჯგუფური ტურები ყაზბეგსა და მთელ საქართველოში, ცხენის ტურები (გერგეტი, ელიას მთა, სიონი, ჯუთა, თრუსო), კოტეჯები და ფიქსირებული ტრანსფერები." />
+  <meta property="og:title" content="Go Georgia Tour — ტურები, ცხენის ტურები და კოტეჯები ყაზბეგში" />
+  <meta property="og:description" content="გამჭვირვალე ფიქსირებული ფასები, პირადი და ჯგუფური ტურები, საცხენოსნო მარშრუტები, სასტუმროები და ტრანსფერები ონლაინ ჯავშნით." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./Gemini_Generated_Image_0979d883667177b2.png" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><rect width='36' height='36' rx='10' fill='%231b4332'/><path d='M6 25l8-13 5 7 4-5 7 11H6z' fill='%23f59e0b'/></svg>" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: "#1b4332",
+              dark: "#133024",
+              light: "#2d6a4f"
+            },
+            amberbrand: {
+              DEFAULT: "#d97706",
+              dark: "#b45309"
+            },
+            sand: "#f8f6f2"
+          },
+          fontFamily: {
+            sans: ["Noto Sans Georgian", "Inter", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts: Noto Sans Georgian + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: "Noto Sans Georgian", "Inter", system-ui, -apple-system, sans-serif;
+      background-color: #f8f6f2;
+      color: #1e293b;
+    }
+    .tab-active {
+      background-color: #1b4332;
+      color: #ffffff;
+    }
+    .tab-inactive {
+      background-color: #ffffff;
+      color: #334155;
+    }
+    .admin-tab-active {
+      border-bottom: 2px solid #1b4332;
+      color: #1b4332;
+      background-color: #ffffff;
+    }
+  </style>
+
+  <!-- Define image fallbacks before body renders to prevent early ReferenceError -->
+  <script>
+    window.GGT_HERO_FALLBACK_URL = "https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_and_Mt._Kazbeg_01.jpg?width=1600";
+    window.handleHeroImageFallback = function (img) {
+      if (!img) return;
+      var step = Number(img.dataset.fallbackStep || 0);
+      if (step === 0) {
+        img.dataset.fallbackStep = "1";
+        img.src = "./images/Gemini_Generated_Image_0979d883667177b2.png";
+      } else if (step === 1) {
+        img.dataset.fallbackStep = "2";
+        img.src = window.GGT_HERO_FALLBACK_URL;
+      } else {
+        img.onerror = null;
+      }
+    };
+    window.handleCardImageFallback = function (img) {
+      if (!img) return;
+      var step = Number(img.dataset.fallbackStep || 0);
+      var altLocal = img.dataset.altLocal || "";
+      var altImagesDir = img.dataset.altImagesDir || "";
+      var remoteFallback = img.dataset.fallback || window.GGT_HERO_FALLBACK_URL;
+      if (step === 0 && altImagesDir) {
+        img.dataset.fallbackStep = "1";
+        img.src = altImagesDir;
+      } else if (step <= 1 && altLocal) {
+        img.dataset.fallbackStep = "2";
+        img.src = altLocal;
+      } else if (step <= 2) {
+        img.dataset.fallbackStep = "3";
+        img.src = remoteFallback;
+      } else {
+        img.onerror = null;
+      }
+    };
+  </script>
+</head>
+<body class="antialiased selection:bg-forest selection:text-white">
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="w-9 h-9 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm group-hover:bg-forest-dark transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 19l6-11 4.5 6.5 3-4.5L21 19H3z" />
+          </svg>
+        </div>
+        <div class="leading-tight whitespace-nowrap">
+          <div class="font-extrabold text-sm sm:text-base tracking-tight text-slate-900">Go Georgia Tour</div>
+          <div class="text-[11px] font-medium text-slate-500 hidden sm:block" data-i18n="brand.sub">ყაზბეგი · საქართველო</div>
+        </div>
+      </a>
+
+      <!-- Desktop Single-Line Navigation -->
+      <nav class="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-semibold text-slate-700">
+        <a href="#tours" class="whitespace-nowrap hover:text-forest transition" data-i18n="nav.tours">ტურები</a>
+        <a href="#horses" class="whitespace-nowrap hover:text-forest transition" data-i18n="nav.horses">ცხენის ტურები</a>
+        <a href="#stays" class="whitespace-nowrap hover:text-forest transition" data-i18n="nav.stays">სასტუმრო და კოტეჯი</a>
+        <a href="#transfers" class="whitespace-nowrap hover:text-forest transition" data-i18n="nav.transfers">ტრანსფერები</a>
+        <a href="#included" class="whitespace-nowrap hover:text-forest transition" data-i18n="nav.included">რა შედის</a>
+      </nav>
+
+      <!-- Header Right Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Language Toggle -->
+        <button id="langToggleBtn" type="button" class="whitespace-nowrap px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-bold text-slate-700 transition">
+          EN
+        </button>
+
+        <!-- Admin Trigger -->
+        <button id="headerAdminBtn" type="button" onclick="openAdminAuth()" class="whitespace-nowrap hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-xs font-semibold text-slate-600 transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span data-i18n="nav.admin">ადმინი</span>
+        </button>
+
+        <!-- Primary Book CTA -->
+        <button type="button" onclick="openBookingModal()" class="whitespace-nowrap px-4 py-2 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs sm:text-sm font-bold shadow-sm transition" data-i18n="nav.book">
+          დაჯავშნა
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Menu" class="lg:hidden p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#tours" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav.tours">ტურები</a>
+      <a href="#horses" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav.horses">ცხენის ტურები</a>
+      <a href="#stays" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav.stays">სასტუმრო და კოტეჯი</a>
+      <a href="#transfers" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav.transfers">ტრანსფერები</a>
+      <a href="#included" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav.included">რა შედის</a>
+      <div class="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
+        <button type="button" onclick="closeMobileMenu(); openAdminAuth();" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600" data-i18n="nav.admin">ადმინი</button>
+        <button type="button" onclick="closeMobileMenu(); openBookingModal();" class="px-4 py-2 rounded-xl bg-forest text-white text-xs font-bold" data-i18n="nav.book">დაჯავშნა</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (WITH UPLOADED KAZBEGI & GERGETI PHOTO) ==================== -->
+  <section id="top" class="relative overflow-hidden bg-slate-900 min-h-[540px] sm:min-h-[600px] flex items-center">
+    <!-- Main Hero Photo -->
+    <img
+      id="heroBgImg"
+      src="./Gemini_Generated_Image_0979d883667177b2.png"
+      alt="გერგეტის სამება და მყინვარწვერი — Go Georgia Tour"
+      class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01]"
+      onerror="handleHeroImageFallback(this)"
+    />
+    <!-- Refined Gradient Overlay (keeps text ultra-legible while showcasing Gergeti & Mt. Kazbek clearly) -->
+    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-900/50 to-slate-900/20"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-slate-950/25"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-24 w-full">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-amber-200 text-xs font-bold mb-5">
+          <span>🏔️</span>
+          <span data-i18n="hero.badge">ყაზბეგი · ჯუთა · თრუსო · მთელი საქართველო</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-white leading-tight tracking-tight mb-4 drop-shadow-sm" data-i18n="hero.title">
+          აღმოაჩინე საქართველო მარტივად და გამჭვირვალე ფასებით
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-100/95 leading-relaxed mb-8 max-w-xl" data-i18n="hero.subtitle">
+          ინდივიდუალური და ჯგუფური ტურები, ცხენის ტურები ყაზბეგში, კოტეჯები და ფიქსირებული ტრანსფერები — ადგილობრივ გიდ პაატა ღუდუშაურთან ერთად.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 mb-10">
+          <button type="button" onclick="openBookingModal()" class="px-6 py-3.5 rounded-2xl bg-amberbrand hover:bg-amberbrand-dark text-white font-bold text-sm sm:text-base shadow-lg shadow-amber-900/25 transition" data-i18n="hero.ctaPrimary">
+            ონლაინ დაჯავშნა
+          </button>
+          <a href="#tours" class="px-6 py-3.5 rounded-2xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white font-bold text-sm sm:text-base transition" data-i18n="hero.ctaSecondary">
+            ტურების ნახვა
+          </a>
+        </div>
+
+        <!-- Simple Trust Highlights -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm text-white/95">
+          <div class="px-3.5 py-2.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15">
+            <div class="font-extrabold text-amber-300" data-i18n="hero.stat1Title">ფიქსირებული</div>
+            <div class="text-xs text-slate-200" data-i18n="hero.stat1Sub">ფარული ხარჯების გარეშე</div>
+          </div>
+          <div class="px-3.5 py-2.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15">
+            <div class="font-extrabold text-amber-300" data-i18n="hero.stat2Title">პირადი & ჯგუფი</div>
+            <div class="text-xs text-slate-200" data-i18n="hero.stat2Sub">მოქნილი ფორმატი</div>
+          </div>
+          <div class="px-3.5 py-2.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15">
+            <div class="font-extrabold text-amber-300" data-i18n="hero.stat3Title">5 მარშრუტი</div>
+            <div class="text-xs text-slate-200" data-i18n="hero.stat3Sub">ცხენის ტური ყაზბეგში</div>
+          </div>
+          <div class="px-3.5 py-2.5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15">
+            <div class="font-extrabold text-amber-300" data-i18n="hero.stat4Title">100% ადგილობრივი</div>
+            <div class="text-xs text-slate-200" data-i18n="hero.stat4Sub">პირდაპირი დაჯავშნა</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 1: TOURS ==================== -->
+  <section id="tours" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-light" data-i18n="tours.eyebrow">საქართველოს მიმართულებები</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="tours.title">პოპულარული ტურები</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="tours.subtitle">
+            აირჩიეთ თქვენთვის სასურველი ფორმატი — ინდივიდუალური ტური მთლიანი მანქანით ან ჯგუფური გასვლა პერსონაზე.
+          </p>
+        </div>
+
+        <!-- Private / Group Switcher -->
+        <div class="inline-flex p-1 rounded-2xl bg-white border border-slate-200 shadow-sm self-start">
+          <button type="button" data-tour-mode="private" class="tour-mode-btn tab-active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="offer.private">
+            ინდივიდუალური (1–4)
+          </button>
+          <button type="button" data-tour-mode="group" class="tour-mode-btn tab-inactive px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="offer.group">
+            ჯგუფური (8+ პერს.)
+          </button>
+        </div>
+      </div>
+
+      <!-- Format Explanation Banner -->
+      <div id="tourFormatBanner" class="mb-8 px-4 py-3.5 rounded-2xl bg-emerald-50/90 border border-emerald-200 text-emerald-950 text-xs sm:text-sm flex items-center gap-3">
+        <span class="text-lg">ℹ️</span>
+        <p id="tourFormatBannerText"></p>
+      </div>
+
+      <!-- Tours Grid -->
+      <div id="toursGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 2: KAZBEGI HORSEBACK RIDING ==================== -->
+  <section id="horses" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amberbrand-dark" data-i18n="horses.eyebrow">ყაზბეგი · ელიას მთა · სიონი · ჯუთა · თრუსო</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="horses.title">საცხენოსნო ტურები ყაზბეგში</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="horses.subtitle">
+            მშვიდი, გაწვრთნილი ცხენები და ადგილობრივი გამყოლი — შესაფერისია როგორც დამწყებთათვის, ისე გამოცდილი მხედრებისთვის.
+          </p>
+        </div>
+
+        <!-- Private / Group Switcher -->
+        <div class="inline-flex p-1 rounded-2xl bg-slate-100 border border-slate-200 self-start">
+          <button type="button" data-horse-mode="private" class="horse-mode-btn tab-active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="horses.modePrivate">
+            ინდივიდუალური (1–2 მხედარი)
+          </button>
+          <button type="button" data-horse-mode="group" class="horse-mode-btn tab-inactive px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="horses.modeGroup">
+            ჯგუფური (3+ მხედარი)
+          </button>
+        </div>
+      </div>
+
+      <!-- Horseback Routes Grid -->
+      <div id="horsesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-10"></div>
+
+      <!-- Quick Horseback Price Calculator -->
+      <div class="rounded-3xl bg-sand border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-1">
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-900" data-i18n="horses.calcTitle">ცხენის ტურის სწრაფი კალკულატორი</h3>
+            <p class="text-xs sm:text-sm text-slate-600" data-i18n="horses.calcSub">აირჩიეთ მარშრუტი და მხედრების რაოდენობა ზუსტი ფასის გასაგებად.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 flex-1 max-w-3xl">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="horses.calcRoute">მარშრუტი</label>
+              <select id="horseCalcRoute" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-forest"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="horses.calcRiders">მხედრების რაოდენობა</label>
+              <input id="horseCalcRiders" type="number" min="1" max="15" value="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-forest" />
+            </div>
+            <div class="flex flex-col justify-between bg-white rounded-xl border border-emerald-200 px-4 py-2">
+              <div class="text-[11px] font-semibold text-slate-500" id="horseCalcFormula"></div>
+              <div class="flex items-center justify-between gap-2">
+                <span id="horseCalcTotal" class="text-lg font-extrabold text-forest">260 ₾</span>
+                <button id="horseCalcBookBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-forest hover:bg-forest-dark text-white text-xs font-bold transition whitespace-nowrap" data-i18n="btn.book">
+                  დაჯავშნა
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 3: HOTELS & COTTAGES ==================== -->
+  <section id="stays" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-light" data-i18n="stays.eyebrow">დასვენება მთაში</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="stays.title">სასტუმროები და კოტეჯები</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="stays.subtitle">
+            დაჯავშნეთ კომფორტული კოტეჯები და სასტუმროები ყაზბეგში, სიონსა და ჯუთაში — ფასი მოცემულია 1 ღამეზე.
+          </p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="inline-flex p-1 rounded-2xl bg-white border border-slate-200 shadow-sm self-start">
+          <button type="button" data-stay-filter="all" class="stay-filter-btn tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="stays.all">ყველა</button>
+          <button type="button" data-stay-filter="cottage" class="stay-filter-btn tab-inactive px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="stays.cottages">კოტეჯები</button>
+          <button type="button" data-stay-filter="hotel" class="stay-filter-btn tab-inactive px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap" data-i18n="stays.hotels">სასტუმროები</button>
+        </div>
+      </div>
+
+      <!-- Stays Grid -->
+      <div id="staysGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 4: FIXED-PRICE TRANSFERS ==================== -->
+  <section id="transfers" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-forest-light" data-i18n="transfers.eyebrow">კომფორტული ავტოპარკი</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="transfers.title">ფიქსირებული ტრანსფერები</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="transfers.subtitle">
+          ზუსტი ფასი მთლიან მანქანაზე ერთი მიმართულებით — საწვავის, პარკინგისა და აეროპორტში დახვედრის ჩათვლით.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white">
+        <table class="w-full text-left border-collapse min-w-[640px]">
+          <thead>
+            <tr class="bg-slate-50 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500">
+              <th class="py-4 px-5" data-i18n="transfers.colRoute">მიმართულება</th>
+              <th class="py-4 px-4" data-i18n="transfers.colTime">დრო</th>
+              <th class="py-4 px-4" data-i18n="transfers.colSedan">სედანი (1–3 პერს.)</th>
+              <th class="py-4 px-4" data-i18n="transfers.colVan">მინივენი / 4x4 (4–6 პერს.)</th>
+              <th class="py-4 px-5 text-right" data-i18n="transfers.colAction">დაჯავშნა</th>
+            </tr>
+          </thead>
+          <tbody id="transfersTableBody" class="divide-y divide-slate-100 text-sm"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 5: WHAT'S INCLUDED / EXCLUDED ==================== -->
+  <section id="included" class="py-16 sm:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-forest-light" data-i18n="inc.eyebrow">გამჭვირვალე პირობები</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1" data-i18n="inc.title">რა შედის და რა არ შედის ფასში</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-emerald-200/80 shadow-sm">
+          <div class="flex items-center gap-2.5 text-forest font-extrabold text-lg mb-4">
+            <span class="w-8 h-8 rounded-xl bg-emerald-100 text-forest flex items-center justify-center">✓</span>
+            <span data-i18n="inc.yesTitle">ფასში შედის</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">•</span><span data-i18n="inc.yes1">კომფორტული ტრანსპორტი, საწვავი და გამოცდილი მძღოლი/გიდი.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">•</span><span data-i18n="inc.yes2">ინდივიდუალურ ტურზე — სასტუმროდან წაყვანა და მოქნილი გაჩერებები.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">•</span><span data-i18n="inc.yes3">საცხენოსნო ტურზე — გაწვრთნილი ცხენი, აღჭურვილობა და გამყოლი.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">•</span><span data-i18n="inc.yes4">ჯავშნის უფასო გაუქმება გასვლამდე 24 საათით ადრე.</span></li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm">
+          <div class="flex items-center gap-2.5 text-slate-800 font-extrabold text-lg mb-4">
+            <span class="w-8 h-8 rounded-xl bg-amber-100 text-amberbrand-dark flex items-center justify-center">!</span>
+            <span data-i18n="inc.noTitle">ცალკე ანგარიშდება</span>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5"><span class="text-amberbrand font-bold">•</span><span data-i18n="inc.no1">მუზეუმების, კანიონებისა და მღვიმეების შესასვლელი ბილეთები (მარტვილი, პრომეთე და სხვ.).</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-amberbrand font-bold">•</span><span data-i18n="inc.no2">კვება, სადილი და ღვინის დეგუსტაცია (თუ კონკრეტულად არ არის მითითებული).</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-amberbrand font-bold">•</span><span data-i18n="inc.no3">მრავალდღიან ტურებზე სასტუმრო (შეგიძლიათ ცალკე შეარჩიოთ ჩვენს კატალოგში).</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-amberbrand font-bold">•</span><span data-i18n="inc.no4">ანგარიშსწორება ხდება ადგილზე (ნაღდი ან საბანკო გადარიცხვით) დადასტურების შემდეგ.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-forest-dark text-slate-200 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="font-extrabold text-xl text-white">Go Georgia Tour</div>
+        <p class="text-sm text-emerald-100/80 mt-1" data-i18n="footer.desc">
+          ტურები, საცხენოსნო მარშრუტები, კოტეჯები და ტრანსფერები საქართველოში — პაატა ღუდუშაური.
+        </p>
+        <div class="mt-3 flex flex-wrap items-center gap-4 text-sm">
+          <a id="footerEmailLink" href="mailto:paataghudushauri@gmail.com" class="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200 font-semibold transition">
+            <span>✉️</span>
+            <span id="footerEmailText">paataghudushauri@gmail.com</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4 text-xs font-semibold text-emerald-100/80">
+        <span>© 2026 Go Georgia Tour</span>
+        <span class="text-emerald-200/70" data-i18n="footer.photoCredit">ფოტოები: Wikimedia Commons (CC BY-SA)</span>
+        <button type="button" onclick="openAdminAuth()" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition" data-i18n="nav.admin">
+          ადმინი
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING EMAIL QUICK CONTACT BUTTON ==================== -->
+  <button id="floatingEmailBtn" type="button" onclick="openContactModal()" class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-forest hover:bg-forest-dark text-white text-xs sm:text-sm font-bold shadow-xl border border-white/20 transition cursor-pointer">
+    <span>✉️</span>
+    <span data-i18n="contact.emailBtn">მოგვწერეთ ელფოსტაზე</span>
+  </button>
+
+  <!-- ==================== CONTACT MODAL ==================== -->
+  <div id="contactModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-6 py-4 bg-forest text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-lg" data-i18n="contact.modalTitle">მოგვწერეთ შეტყობინება</h3>
+          <p class="text-xs text-emerald-100/85" data-i18n="contact.modalSub">გიპასუხებთ უმოკლეს დროში</p>
+        </div>
+        <button type="button" onclick="closeContactModal()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-4">
+        <!-- Direct Email + Copy / Gmail Actions -->
+        <div class="p-3.5 rounded-2xl bg-sand border border-slate-200 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold text-slate-500" data-i18n="contact.directEmail">პირდაპირი ელფოსტა</div>
+              <div id="contactModalEmailText" class="text-sm font-extrabold text-slate-900 truncate">paataghudushauri@gmail.com</div>
+            </div>
+            <button type="button" onclick="copyContactEmail()" class="shrink-0 px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-forest text-xs font-bold text-slate-700 transition" data-i18n="contact.copyBtn">
+              კოპირება
+            </button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <a id="contactGmailBtn" href="https://mail.google.com/mail/?view=cm&fs=1&to=paataghudushauri@gmail.com&su=Go%20Georgia%20Tour%20Inquiry" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-forest text-xs font-bold text-forest transition" data-i18n="contact.openGmail">
+              Gmail-ში გახსნა ↗
+            </a>
+            <a id="contactMailtoBtn" href="mailto:paataghudushauri@gmail.com?subject=Go%20Georgia%20Tour%20Inquiry" class="flex-1 text-center px-3 py-2 rounded-xl bg-white border border-slate-200 hover:border-slate-400 text-xs font-bold text-slate-600 transition" data-i18n="contact.openMailApp">
+              მეილ აპით ✉️
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Message Form -->
+        <form id="contactForm" class="space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.name">სახელი და გვარი *</label>
+            <input id="contactName" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.email">ელფოსტა *</label>
+              <input id="contactEmail" type="email" required placeholder="name@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="contact.phoneOpt">ტელეფონი (არასავალდ.)</label>
+              <input id="contactPhone" type="tel" placeholder="+995 5XX XX XX XX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="contact.messageLabel">შეტყობინება *</label>
+            <textarea id="contactMessage" rows="3" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm"></textarea>
+          </div>
+          <button id="contactSubmitBtn" type="submit" class="w-full py-3 rounded-2xl bg-forest hover:bg-forest-dark disabled:opacity-50 text-white font-extrabold text-sm shadow-md transition" data-i18n="contact.sendBtn">
+            შეტყობინების გაგზავნა
+          </button>
+        </form>
+
+        <!-- Contact Success State -->
+        <div id="contactSuccess" class="hidden text-center py-5 space-y-3">
+          <div class="w-12 h-12 rounded-full bg-emerald-100 text-forest text-xl font-bold mx-auto flex items-center justify-center">✓</div>
+          <h4 class="text-lg font-extrabold text-slate-900" data-i18n="contact.successTitle">შეტყობინება გაიგზავნა!</h4>
+          <p class="text-xs sm:text-sm text-slate-600" data-i18n="contact.successDesc">მადლობა მოწერისთვის — მალე გიპასუხებთ მითითებულ ელფოსტაზე.</p>
+          <button type="button" onclick="closeContactModal()" class="px-5 py-2 rounded-xl bg-forest text-white text-xs sm:text-sm font-bold" data-i18n="form.close">დახურვა</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BOOKING MODAL ==================== -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
+    <div class="w-full max-w-lg bg-white rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-6 py-4 bg-forest text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-extrabold text-lg" data-i18n="form.title">ჯავშნის გაფორმება</h3>
+          <p class="text-xs text-emerald-100/85" data-i18n="form.sub">უფასო გაუქმება 24 სთ-ით ადრე · წინასწარი გადახდის გარეშე</p>
+        </div>
+        <button type="button" onclick="closeBookingModal()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto">
+        <form id="bookingForm" class="space-y-4">
+          <!-- Category & Service Picker (visible when opened generically or editable) -->
+          <div id="genericPickerWrap" class="grid grid-cols-1 sm:grid-cols-2 gap-3 hidden">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.category">კატეგორია</label>
+              <select id="bookingCategorySelect" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold">
+                <option value="tour" data-i18n="cat.tour">ტური</option>
+                <option value="horse" data-i18n="cat.horse">ცხენის ტური</option>
+                <option value="stay" data-i18n="cat.stay">სასტუმრო / კოტეჯი</option>
+                <option value="transfer" data-i18n="cat.transfer">ტრანსფერი</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.chooseService">აირჩიეთ სერვისი</label>
+              <select id="bookingItemSelect" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold"></select>
+            </div>
+          </div>
+
+          <!-- Selected Service Summary Box -->
+          <div class="p-3.5 rounded-2xl bg-sand border border-slate-200">
+            <div class="text-xs font-bold text-slate-500" data-i18n="form.selected">არჩეული სერვისი</div>
+            <input id="bookServiceName" type="text" readonly class="w-full bg-transparent font-extrabold text-slate-900 text-sm sm:text-base focus:outline-none mt-0.5" />
+          </div>
+
+          <!-- Format Selector (Private / Group or Sedan / Minivan — hidden for Stays) -->
+          <div id="offerTypeWrap">
+            <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.format">ფორმატი</label>
+            <select id="bookOfferType" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold bg-white"></select>
+          </div>
+
+          <!-- Upcoming Lock Schedule Notice (shown when selected tour/horse has locked dates/times) -->
+          <div id="bookingLockNotice" class="hidden p-3 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900 text-xs space-y-1"></div>
+
+          <!-- Single Date + Time + Guests (Tours, Horseback, Transfers) -->
+          <div id="singleDateRow" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.date">თარიღი *</label>
+              <input id="bookDate" type="date" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.time">სასურველი დრო</label>
+              <input id="bookTime" type="time" value="09:00" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.guests">სტუმრები *</label>
+              <input id="bookGuests" type="number" min="1" max="30" value="2" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-bold" />
+            </div>
+          </div>
+
+          <!-- Active Lock Conflict Error Box -->
+          <div id="bookingLockError" class="hidden p-3.5 rounded-2xl bg-red-50 border border-red-200 text-red-800 text-xs font-bold"></div>
+
+          <!-- Check-in / Check-out + Guests (Hotels & Cottages) -->
+          <div id="stayDateRow" class="hidden space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.checkIn">შემოსვლა (Check-in) *</label>
+                <input id="bookCheckIn" type="date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.checkOut">გასვლა (Check-out) *</label>
+                <input id="bookCheckOut" type="date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.guests">სტუმრების რაოდენობა *</label>
+              <input id="bookStayGuests" type="number" min="1" max="20" value="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold" />
+              <p id="stayCapacityWarn" class="hidden text-xs text-amber-700 font-semibold mt-1"></p>
+            </div>
+          </div>
+
+          <!-- Live Transparent Price Box -->
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-between gap-3">
+            <div>
+              <div class="text-xs font-bold text-emerald-800" data-i18n="form.estTotal">სავარაუდო ჯამი</div>
+              <div id="bookFormulaText" class="text-xs text-emerald-700 mt-0.5"></div>
+            </div>
+            <div id="bookEstPrice" class="text-2xl font-extrabold text-forest whitespace-nowrap">350 ₾</div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.name">სახელი და გვარი *</label>
+              <input id="bookName" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.phone">ტელეფონი *</label>
+              <input id="bookPhone" type="tel" required placeholder="+995 5XX XX XX XX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.email">ელფოსტა *</label>
+            <input id="bookEmail" type="email" required placeholder="name@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="form.notes">დამატებითი შენიშვნა (სურვილისამებრ)</label>
+            <textarea id="bookNotes" rows="2" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm"></textarea>
+          </div>
+
+          <p id="bookingValidationError" class="hidden text-xs font-bold text-red-600"></p>
+
+          <button id="bookingSubmitBtn" type="submit" class="w-full py-3.5 rounded-2xl bg-forest hover:bg-forest-dark disabled:opacity-50 disabled:cursor-not-allowed text-white font-extrabold text-sm shadow-md transition" data-i18n="form.submit">
+            ჯავშნის გაგზავნა
+          </button>
+        </form>
+
+        <!-- Booking Confirmation State -->
+        <div id="bookingSuccess" class="hidden text-center py-6 space-y-4">
+          <div class="w-14 h-14 rounded-full bg-emerald-100 text-forest text-2xl font-bold mx-auto flex items-center justify-center">✓</div>
+          <h4 class="text-xl font-extrabold text-slate-900" data-i18n="form.successTitle">ჯავშანი წარმატებით გაიგზავნა!</h4>
+          <p class="text-sm text-slate-600" data-i18n="form.successDesc">მალე დაგიკავშირდებით ელფოსტით ან ტელეფონით დეტალების დასადასტურებლად.</p>
+          <div class="inline-block px-4 py-2 rounded-xl bg-sand border border-slate-200 text-xs font-bold text-slate-700">
+            <span data-i18n="form.ref">ჯავშნის კოდი:</span> <span id="bookingRefCode" class="text-forest">GGT-000000</span>
+          </div>
+          <div class="pt-2">
+            <button type="button" onclick="closeBookingModal()" class="px-6 py-2.5 rounded-xl bg-forest text-white text-sm font-bold" data-i18n="form.close">დახურვა</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ADMIN LOGIN MODAL ==================== -->
+  <div id="adminAuthModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/75 backdrop-blur-sm">
+    <div class="w-full max-w-sm bg-white rounded-3xl shadow-2xl p-6">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-extrabold text-lg text-slate-900" data-i18n="admin.loginTitle">ადმინის პანელი</h3>
+        <button type="button" onclick="closeAdminAuth()" class="text-slate-400 hover:text-slate-700 font-bold">✕</button>
+      </div>
+      <form id="adminAuthForm" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.password">პაროლი</label>
+          <input id="adminPassInput" type="password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+          <p class="text-[11px] text-slate-400 mt-1" data-i18n="admin.hint">ნაგულისხმევი პაროლი: admin123</p>
+        </div>
+        <p id="adminAuthError" class="hidden text-xs font-bold text-red-600" data-i18n="admin.wrongPass">პაროლი არასწორია</p>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-forest hover:bg-forest-dark text-white font-bold text-sm" data-i18n="admin.enter">შესვლა</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== ADMIN PANEL MODAL ==================== -->
+  <div id="adminPanelModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-slate-900/75 backdrop-blur-sm">
+    <div class="w-full max-w-5xl bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="px-6 py-4 bg-forest text-white flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 flex-wrap">
+          <h3 class="font-bold text-lg" data-i18n="admin.panelTitle">Go Georgia Tour — ადმინის პანელი</h3>
+          <span id="dbModeBadge" class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/15 text-emerald-200">ლოკალური რეჟიმი</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="adminLogoutBtn" type="button" onclick="logoutAdmin()" class="hidden px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-semibold" data-i18n="admin.logout">გასვლა</button>
+          <button type="button" onclick="closeAdminPanel()" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold">✕ <span data-i18n="form.close">დახურვა</span></button>
+        </div>
+      </div>
+
+      <!-- Admin Tabs -->
+      <div class="px-6 pt-3 bg-slate-50 border-b border-slate-200 flex gap-2 overflow-x-auto">
+        <button type="button" data-atab="bookings" class="admin-tab admin-tab-active px-4 py-2.5 text-xs sm:text-sm font-bold rounded-t-xl whitespace-nowrap" data-i18n="admin.tabBookings">ჯავშნები</button>
+        <button type="button" data-atab="locks" class="admin-tab px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-600 rounded-t-xl whitespace-nowrap" data-i18n="admin.tabLocks">ჩაკეტვა / გრაფიკი</button>
+        <button type="button" data-atab="tours" class="admin-tab px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-600 rounded-t-xl whitespace-nowrap" data-i18n="admin.tabTours">ტურები</button>
+        <button type="button" data-atab="horses" class="admin-tab px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-600 rounded-t-xl whitespace-nowrap" data-i18n="admin.tabHorses">ცხენის ტურები</button>
+        <button type="button" data-atab="stays" class="admin-tab px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-600 rounded-t-xl whitespace-nowrap" data-i18n="admin.tabStays">სასტუმრო და კოტეჯი</button>
+        <button type="button" data-atab="settings" class="admin-tab px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-600 rounded-t-xl whitespace-nowrap" data-i18n="admin.tabSettings">პარამეტრები</button>
+      </div>
+
+      <!-- Admin Body -->
+      <div class="p-6 overflow-y-auto flex-1 space-y-6">
+        <!-- TAB 1: BOOKINGS -->
+        <div id="atab-bookings" class="admin-pane space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="text-sm font-bold text-slate-700">
+              <span data-i18n="admin.totalBookings">სულ ჯავშნები:</span> <span id="adminBookingsCount" class="text-forest">0</span>
+            </div>
+            <button type="button" onclick="exportBookingsCSV()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold transition" data-i18n="admin.exportCsv">
+              CSV ექსპორტი (Excel)
+            </button>
+          </div>
+          <div id="adminBookingsList" class="space-y-3"></div>
+        </div>
+
+        <!-- TAB 2: TOUR LOCKS / SCHEDULE BLOCKING -->
+        <div id="atab-locks" class="admin-pane hidden space-y-6">
+          <form id="addLockForm" class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div class="font-extrabold text-sm text-slate-900" data-i18n="admin.lockFormTitle">ტურის ჩაკეტვა კონკრეტულ დროებში</div>
+                <p class="text-xs text-slate-500 mt-0.5" data-i18n="admin.lockFormSub">მითითებულ თარიღებსა ან საათებში კლიენტები ამ ტურს ვერ დაჯავშნიან.</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <button type="button" onclick="applyLockPreset('today')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-forest text-[11px] font-bold text-slate-700" data-i18n="admin.presetToday">დღეს</button>
+                <button type="button" onclick="applyLockPreset('tomorrow')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-forest text-[11px] font-bold text-slate-700" data-i18n="admin.presetTomorrow">ხვალ</button>
+                <button type="button" onclick="applyLockPreset('week')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-forest text-[11px] font-bold text-slate-700" data-i18n="admin.presetWeek">1 კვირა</button>
+                <button type="button" onclick="applyLockPreset('month')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-forest text-[11px] font-bold text-slate-700" data-i18n="admin.presetMonth">1 თვე</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.lockTarget">რომელი ტური ჩაიკეტოს</label>
+                <select id="lockTargetSelect" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.lockStartDate">საწყისი თარიღი *</label>
+                <input id="lockStartDate" type="date" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.lockEndDate">საბოლოო თარიღი *</label>
+                <input id="lockEndDate" type="date" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer select-none">
+                <input id="lockAllDay" type="checkbox" checked class="w-4 h-4 rounded accent-forest" />
+                <span data-i18n="admin.lockAllDay">მთელი დღე ჩაკეტილია</span>
+              </label>
+
+              <div id="lockTimeRangeWrap" class="hidden flex items-center gap-2">
+                <label class="text-xs font-bold text-slate-600">
+                  <span data-i18n="admin.lockFromTime">საიდან:</span>
+                  <input id="lockStartTime" type="time" value="09:00" class="ml-1 px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold" />
+                </label>
+                <label class="text-xs font-bold text-slate-600">
+                  <span data-i18n="admin.lockToTime">სადამდე:</span>
+                  <input id="lockEndTime" type="time" value="14:00" class="ml-1 px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-bold" />
+                </label>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <input id="lockReason" type="text" placeholder="მიზეზი (მაგ: ზამთრის სეზონი / გზა ჩაკეტილია / დაკავებულია)" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm" />
+              <button type="submit" class="px-5 py-2.5 rounded-xl bg-amberbrand hover:bg-amberbrand-dark text-white text-xs sm:text-sm font-extrabold transition whitespace-nowrap" data-i18n="admin.lockAddBtn">
+                🔒 ჩაკეტვის დამატება
+              </button>
+            </div>
+            <p id="lockFormError" class="hidden text-xs font-bold text-red-600"></p>
+          </form>
+
+          <div>
+            <h4 class="font-extrabold text-sm text-slate-800 mb-3" data-i18n="admin.activeLocksTitle">აქტიური ჩაკეტვები</h4>
+            <div id="adminLocksList" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: TOURS -->
+        <div id="atab-tours" class="admin-pane hidden space-y-6">
+          <form id="addTourForm" class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <div class="font-extrabold text-sm text-slate-900" data-i18n="admin.addTourTitle">ახალი ტურის დამატება</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
+              <input id="newTourKa" type="text" required placeholder="დასახელება (ქარ)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <input id="newTourEn" type="text" required placeholder="Title (EN)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <input id="newTourPrivate" type="number" min="0" required placeholder="ინდ. ფასი ₾" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <input id="newTourGroup" type="number" min="0" required placeholder="ჯგ. ფასი ₾" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <button type="submit" class="px-4 py-2 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs sm:text-sm font-bold transition" data-i18n="admin.addBtn">დამატება</button>
+            </div>
+          </form>
+          <div id="adminToursList" class="space-y-2.5"></div>
+        </div>
+
+        <!-- TAB 4: HORSEBACK -->
+        <div id="atab-horses" class="admin-pane hidden space-y-3">
+          <div id="adminHorsesList" class="space-y-2.5"></div>
+        </div>
+
+        <!-- TAB 5: HOTELS & COTTAGES -->
+        <div id="atab-stays" class="admin-pane hidden space-y-6">
+          <form id="addStayForm" class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+            <div class="font-extrabold text-sm text-slate-900" data-i18n="admin.addStayTitle">ახალი კოტეჯის ან სასტუმროს დამატება</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5">
+              <select id="newStayType" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-semibold">
+                <option value="cottage" data-i18n="stays.badgeCottage">კოტეჯი</option>
+                <option value="hotel" data-i18n="stays.badgeHotel">სასტუმრო</option>
+              </select>
+              <input id="newStayKa" type="text" required placeholder="დასახელება (ქარ)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <input id="newStayEn" type="text" required placeholder="Title (EN)" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <input id="newStayPrice" type="number" min="0" required placeholder="₾ / ღამე" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <input id="newStayGuests" type="number" min="1" max="20" value="4" required placeholder="სტუმრები" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm" />
+              <button type="submit" class="px-4 py-2 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs sm:text-sm font-bold transition" data-i18n="admin.addBtn">დამატება</button>
+            </div>
+          </form>
+          <div id="adminStaysList" class="space-y-2.5"></div>
+        </div>
+
+        <!-- TAB 6: SETTINGS -->
+        <div id="atab-settings" class="admin-pane hidden">
+          <form id="adminSettingsForm" class="max-w-xl space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.setEmail">საკონტაქტო ელფოსტა</label>
+              <input id="setEmail" type="email" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.setHeroImg">მთავარი ფოტოს მისამართი (Hero Photo)</label>
+              <input id="setHeroImg" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              <p class="text-[11px] text-slate-400 mt-1" data-i18n="admin.setHeroHint">ნაგულისხმევი: ./Gemini_Generated_Image_0979d883667177b2.png</p>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1">Google Apps Script URL</label>
+              <input id="setScriptUrl" type="url" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" data-i18n="admin.setPass">ახალი პაროლი (დატოვეთ ცარიელი თუ არ ცვლით)</label>
+              <input id="setPass" type="password" placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+            </div>
+            <button type="submit" class="px-6 py-2.5 rounded-xl bg-forest hover:bg-forest-dark text-white text-sm font-bold transition" data-i18n="admin.saveBtn">შენახვა</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl bg-slate-900 text-white text-xs sm:text-sm font-bold shadow-xl"></div>
+
+  <script>
+    // ==================== EDITABLE SITE CONFIGURATION ====================
+    const SITE_CONFIG = {
+      brandName: "Go Georgia Tour",
+      email: "paataghudushauri@gmail.com",
+      scriptUrl: "https://script.google.com/macros/s/AKfycbwwAswzbUxpFZJMNMlLFzp25SzXVNlewFdCZedzIbZh02-6BQm2e4VdWKfWH2caaizF/exec",
+      heroImage: "./Gemini_Generated_Image_0979d883667177b2.png",
+      heroFallbackUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_and_Mt._Kazbeg_01.jpg?width=1600"
+    };
+
+    const STORAGE_KEYS = {
+      tours: "ggt_tours_v6",
+      horses: "ggt_horses_v6",
+      stays: "ggt_stays_v6",
+      locks: "ggt_locks_v1",
+      bookings: "ggt_bookings_v3",
+      settings: "ggt_settings_v3",
+      adminPass: "ggt_admin_pass_v3"
+    };
+
+    // Fallback chain for newly generated snowy local photos (works both with clean names and original downloaded names, plus Wikimedia fallback in preview)
+    const CARD_IMAGE_FALLBACKS = {
+      "juta": {
+        altImagesDir: "./images/chaukhi-snow.png",
+        altLocal: "./watermarked_img_10455014531225501651.png",
+        remote: "https://commons.wikimedia.org/wiki/Special:FilePath/Chaukhi_Mountain,_Mtskheta-Mtianeti,_Georgia.jpg?width=900"
+      },
+      "truso": {
+        altImagesDir: "./images/truso-snow.png",
+        altLocal: "./watermarked_img_12589391084955694959.png",
+        remote: "https://commons.wikimedia.org/wiki/Special:FilePath/Truso_valley_fossil_travertines.jpg?width=900"
+      },
+      "h-elia": {
+        altImagesDir: "./images/elia-snow.png",
+        altLocal: "./watermarked_img_17248779260673672155.png",
+        remote: "https://commons.wikimedia.org/wiki/Special:FilePath/Stepantsminda-Kazbegi.JPG?width=900"
+      },
+      "h-juta": {
+        altImagesDir: "./images/chaukhi-snow.png",
+        altLocal: "./watermarked_img_10455014531225501651.png",
+        remote: "https://commons.wikimedia.org/wiki/Special:FilePath/Chaukhi_Mountain_%26_Tina_Lake,_Juta_Valley,_Mtskheta-Mtianeti,_Georgia.jpg?width=900"
+      },
+      "h-truso": {
+        altImagesDir: "./images/truso-snow.png",
+        altLocal: "./watermarked_img_12589391084955694959.png",
+        remote: "https://commons.wikimedia.org/wiki/Special:FilePath/Truso_Valley_2022-09-01-1.jpg?width=900"
+      },
+      "stay-juta-lodge": {
+        altImagesDir: "./images/chaukhi-snow.png",
+        altLocal: "./watermarked_img_10455014531225501651.png",
+        remote: "https://commons.wikimedia.org/wiki/Special:FilePath/Scenery_at_Juta_-_Sno_Valley_-_Greater_Caucasus_-_Georgia_-_02_(18456228529)_(2).jpg?width=900"
+      }
+    };
+
+    function getCardImageAttrs(id) {
+      const fb = CARD_IMAGE_FALLBACKS[id];
+      if (!fb) return "";
+      return `data-alt-images-dir="${escapeHtml(fb.altImagesDir)}" data-alt-local="${escapeHtml(fb.altLocal)}" data-fallback="${escapeHtml(fb.remote)}"`;
+    }
+
+    // ==================== DEFAULT CATALOG DATA (REAL GEORGIA & SNOWY KAZBEGI PHOTOS) ====================
+    const DEFAULT_TOURS = [
+      {
+        id: "kazbegi",
+        titleKa: "ყაზბეგი და გერგეტის სამება",
+        titleEn: "Kazbegi & Gergeti Trinity",
+        descKa: "ანანურის ციხე, გუდაურის პანორამა და გერგეტის სამება.",
+        descEn: "Ananuri Fortress, Gudauri viewpoint & Gergeti Trinity Church.",
+        includesKa: "ტრანსპორტი, საწვავი, გიდი/მძღოლი, წყალი.",
+        includesEn: "Transport, fuel, guide/driver, water.",
+        durationKa: "1 დღე (9–10 სთ)",
+        durationEn: "1 day (9–10 hrs)",
+        privatePrice: 350,
+        groupPrice: 95,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kazbek,_Gergeti_Trinity_Church_2017.jpg?width=900"
+      },
+      {
+        id: "juta",
+        titleKa: "ჯუთა და ჭაუხები",
+        titleEn: "Juta & Chaukhi",
+        descKa: "ალპური ხეობა და მარტივი ლაშქრობა ჭაუხების ხედით.",
+        descEn: "Alpine valley & scenic hike beneath the Chaukhi massif.",
+        includesKa: "4x4 ტრანსპორტი, საწვავი, გიდი, წყალი.",
+        includesEn: "4x4 transport, fuel, guide, water.",
+        durationKa: "1 დღე (10–11 სთ)",
+        durationEn: "1 day (10–11 hrs)",
+        privatePrice: 450,
+        groupPrice: 120,
+        image: "./chaukhi-snow.png"
+      },
+      {
+        id: "truso",
+        titleKa: "თრუსოს ხეობა",
+        titleEn: "Truso Valley",
+        descKa: "ტრავერტინები, მინერალური ტბა და ძველი კოშკები.",
+        descEn: "Mineral travertines, Abano Lake & medieval towers.",
+        includesKa: "4x4 ტრანსპორტი, საწვავი, გიდი, წყალი.",
+        includesEn: "4x4 transport, fuel, guide, water.",
+        durationKa: "1 დღე (10 სთ)",
+        durationEn: "1 day (10 hrs)",
+        privatePrice: 420,
+        groupPrice: 115,
+        image: "./truso-snow.png"
+      },
+      {
+        id: "kakheti",
+        titleKa: "კახეთი — სიღნაღი და ღვინის დეგუსტაცია",
+        titleEn: "Kakheti & Sighnaghi",
+        descKa: "ბოდბის მონასტერი, სიღნაღი და საოჯახო მარანი.",
+        descEn: "Bodbe Monastery, Sighnaghi & local winery stop.",
+        includesKa: "ტრანსპორტი, საწვავი, გიდი/მძღოლი, წყალი.",
+        includesEn: "Transport, fuel, guide/driver, water.",
+        durationKa: "1 დღე (9 სთ)",
+        durationEn: "1 day (9 hrs)",
+        privatePrice: 380,
+        groupPrice: 110,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sighnaghi,_Georgia.jpg?width=900"
+      },
+      {
+        id: "martvili",
+        titleKa: "მარტვილის კანიონი და პრომეთეს მღვიმე",
+        titleEn: "Martvili Canyon & Prometheus Cave",
+        descKa: "მარტვილის კანიონი და პრომეთეს კარსტული მღვიმე.",
+        descEn: "Martvili Canyon viewpoints & Prometheus Cave.",
+        includesKa: "ტრანსპორტი, საწვავი, მძღოლი/გიდი (ბილეთები ცალკე).",
+        includesEn: "Transport, fuel, guide/driver (tickets separate).",
+        durationKa: "1 დღე (11–12 სთ)",
+        durationEn: "1 day (11–12 hrs)",
+        privatePrice: 550,
+        groupPrice: 135,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Martvili_canyon_Gruzia_2019_1.jpg?width=900"
+      },
+      {
+        id: "svaneti",
+        titleKa: "სვანეთი — მესტია და უშგული",
+        titleEn: "Svaneti: Mestia & Ushguli",
+        descKa: "მესტია, უშგული, სვანური კოშკები და მყინვარების ხედები.",
+        descEn: "Mestia, Ushguli, Svan towers & glacier views.",
+        includesKa: "ტრანსპორტი, საწვავი, გიდი/მძღოლი (სასტუმრო ცალკე).",
+        includesEn: "Transport, fuel, guide/driver (lodging separate).",
+        durationKa: "3 დღე / 2 ღამე",
+        durationEn: "3 days / 2 nights",
+        privatePrice: 1650,
+        groupPrice: 420,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ushguli_Svaneti_Georgia.JPG?width=900"
+      }
+    ];
+
+    const DEFAULT_HORSE_DATA = [
+      {
+        id: "h-gergeti",
+        titleKa: "გერგეტის ფერდობები",
+        titleEn: "Gergeti Slopes",
+        durationKa: "1.5 სთ",
+        durationEn: "1.5 hrs",
+        descKa: "მშვიდი გასეირნება გერგეტის სამებისკენ პანორამული ხედებით.",
+        descEn: "Calm scenic ride toward Gergeti Trinity Church.",
+        privatePrice: 130,
+        groupPrice: 90,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Field_with_Wildflowers_and_Horse_-_Road_to_Gergeti_Trinity_Church_-_Outside_Kazbegi_-_Georgia_(18578101811).jpg?width=900"
+      },
+      {
+        id: "h-elia",
+        titleKa: "ელიას მთა (სტეფანწმინდა)",
+        titleEn: "Mount Elia (Stepantsminda)",
+        durationKa: "2–2.5 სთ",
+        durationEn: "2–2.5 hrs",
+        descKa: "პანორამული ასვლა ელიას მთის გადასახედზე — მყინვარწვერისა და გერგეტის ხედებით.",
+        descEn: "Scenic ridge ride above Stepantsminda with views of Mt. Kazbek & Gergeti.",
+        privatePrice: 160,
+        groupPrice: 115,
+        image: "./elia-snow.png"
+      },
+      {
+        id: "h-sioni",
+        titleKa: "სოფელი სიონი (ყაზბეგი)",
+        titleEn: "Sioni Village (Kazbegi)",
+        durationKa: "2–3 სთ",
+        durationEn: "2–3 hrs",
+        descKa: "მშვიდი მარშრუტი სოფელ სიონის ხეობასა და ალპურ მდელოებზე (დამწყებთათვისაც).",
+        descEn: "Peaceful valley & meadow ride near Sioni village, suitable for beginners.",
+        privatePrice: 150,
+        groupPrice: 110,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sioni_Church,_Khevi,_Georgia.jpg?width=900"
+      },
+      {
+        id: "h-juta",
+        titleKa: "ჯუთა — მეხუთე სეზონი / ტბა",
+        titleEn: "Juta — Fifth Season / Lake",
+        durationKa: "2 სთ",
+        durationEn: "2 hrs",
+        descKa: "ალპური მარშრუტი ჭაუხების მასივის ძირში და ტბამდე.",
+        descEn: "Alpine trail beneath Chaukhi massif to the lake.",
+        privatePrice: 170,
+        groupPrice: 120,
+        image: "./chaukhi-snow.png"
+      },
+      {
+        id: "h-truso",
+        titleKa: "თრუსოს ხეობის მარშრუტი",
+        titleEn: "Truso Valley Ride",
+        durationKa: "3 სთ",
+        durationEn: "3 hrs",
+        descKa: "ხანგრძლივი გასეირნება გაშლილ ხეობაში მინერალურ წყლებთან.",
+        descEn: "Extended ride through the wide canyon and mineral springs.",
+        privatePrice: 220,
+        groupPrice: 160,
+        image: "./truso-snow.png"
+      }
+    ];
+
+    const DEFAULT_STAYS_DATA = [
+      {
+        id: "stay-kazbegi-cottage",
+        type: "cottage",
+        locationKa: "ყაზბეგი / სტეფანწმინდა",
+        locationEn: "Kazbegi / Stepantsminda",
+        titleKa: "პანორამული ხის კოტეჯი ყაზბეგში",
+        titleEn: "Panoramic Wooden Cottage in Kazbegi",
+        descKa: "მყუდრო ხის კოტეჯი მყინვარწვერის ხედით, ბუხრითა და ეზოთი.",
+        descEn: "Cozy wooden cottage facing Mt. Kazbek with fireplace and private yard.",
+        amenitiesKa: ["Wi-Fi", "მთის ხედი", "ბუხარი", "უფასო პარკინგი"],
+        amenitiesEn: ["Wi-Fi", "Mountain View", "Fireplace", "Free Parking"],
+        maxGuests: 4,
+        pricePerNight: 280,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kazbegi,_Stepantsminda,_Georgia.jpg?width=900"
+      },
+      {
+        id: "stay-sioni-cottage",
+        type: "cottage",
+        locationKa: "სოფელი სიონი, ყაზბეგი",
+        locationEn: "Sioni Village, Kazbegi",
+        titleKa: "საოჯახო კოტეჯი სოფელ სიონში",
+        titleEn: "Cozy Family Cottage in Sioni",
+        descKa: "მშვიდი გარემო ბუნებაში, ტერასით და სრულად აღჭურვილი სამზარეულოთი.",
+        descEn: "Quiet nature retreat with terrace and fully equipped kitchen.",
+        amenitiesKa: ["Wi-Fi", "ტერასა", "სამზარეულო", "პარკინგი"],
+        amenitiesEn: ["Wi-Fi", "Terrace", "Kitchen", "Free Parking"],
+        maxGuests: 6,
+        pricePerNight: 240,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sioni,_Georgia.jpg?width=900"
+      },
+      {
+        id: "stay-stepantsminda-hotel",
+        type: "hotel",
+        locationKa: "სტეფანწმინდა",
+        locationEn: "Stepantsminda",
+        titleKa: "ბუტიკ-სასტუმრო სტეფანწმინდაში",
+        titleEn: "Boutique Mountain Hotel in Stepantsminda",
+        descKa: "კომფორტული ნომრები აივნით და დილის საუზმით.",
+        descEn: "Comfortable rooms with balconies and daily breakfast included.",
+        amenitiesKa: ["საუზმე", "Wi-Fi", "მთის ხედი", "პარკინგი"],
+        amenitiesEn: ["Breakfast", "Wi-Fi", "Mountain View", "Free Parking"],
+        maxGuests: 3,
+        pricePerNight: 320,
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rooms_Hotel_Kazbegi.jpg?width=900"
+      },
+      {
+        id: "stay-juta-lodge",
+        type: "hotel",
+        locationKa: "ჯუთა",
+        locationEn: "Juta",
+        titleKa: "ალპური ლოჯი ჯუთაში",
+        titleEn: "Alpine Lodge in Juta",
+        descKa: "სასტუმრო ჭაუხების ძირში — იდეალურია მოლაშქრეებისა და ოჯახებისთვის.",
+        descEn: "Mountain lodge at the foot of Chaukhi — ideal for hikers and families.",
+        amenitiesKa: ["საუზმე", "მთის ხედი", "Wi-Fi"],
+        amenitiesEn: ["Breakfast", "Mountain View", "Wi-Fi"],
+        maxGuests: 4,
+        pricePerNight: 290,
+        image: "./chaukhi-snow.png"
+      }
+    ];
+
+    const TRANSFERS_DATA = [
+      { id: "tr-tbs", routeKa: "თბილისის აეროპორტი ↔ თბილისი ცენტრი", routeEn: "Tbilisi Airport ↔ City Center", timeKa: "30 წთ", timeEn: "30 min", sedan: 65, van: 110 },
+      { id: "tr-kazbegi", routeKa: "თბილისი ↔ ყაზბეგი (სტეფანწმინდა)", routeEn: "Tbilisi ↔ Kazbegi (Stepantsminda)", timeKa: "3–3.5 სთ", timeEn: "3–3.5 hrs", sedan: 260, van: 360 },
+      { id: "tr-gudauri", routeKa: "თბილისი ↔ გუდაური", routeEn: "Tbilisi ↔ Gudauri", timeKa: "2.5 სთ", timeEn: "2.5 hrs", sedan: 210, van: 300 },
+      { id: "tr-sighnaghi", routeKa: "თბილისი ↔ სიღნაღი / კახეთი", routeEn: "Tbilisi ↔ Sighnaghi / Kakheti", timeKa: "2 სთ", timeEn: "2 hrs", sedan: 180, van: 270 },
+      { id: "tr-kutaisi", routeKa: "თბილისი ↔ ქუთაისის აეროპორტი", routeEn: "Tbilisi ↔ Kutaisi Airport", timeKa: "3.5–4 სთ", timeEn: "3.5–4 hrs", sedan: 330, van: 460 },
+      { id: "tr-batumi", routeKa: "თბილისი ↔ ბათუმი", routeEn: "Tbilisi ↔ Batumi", timeKa: "5.5–6 სთ", timeEn: "5.5–6 hrs", sedan: 490, van: 680 }
+    ];
+
+    // ==================== I18N DICTIONARY ====================
+    const I18N = {
+      ka: {
+        "brand.sub": "ყაზბეგი · საქართველო",
+        "nav.tours": "ტურები",
+        "nav.horses": "ცხენის ტურები",
+        "nav.stays": "სასტუმრო და კოტეჯი",
+        "nav.transfers": "ტრანსფერები",
+        "nav.included": "რა შედის",
+        "nav.admin": "ადმინი",
+        "nav.book": "დაჯავშნა",
+        "hero.badge": "ყაზბეგი · ჯუთა · თრუსო · მთელი საქართველო",
+        "hero.title": "აღმოაჩინე საქართველო მარტივად და გამჭვირვალე ფასებით",
+        "hero.subtitle": "ინდივიდუალური და ჯგუფური ტურები, ცხენის ტურები ყაზბეგში, კოტეჯები და ფიქსირებული ტრანსფერები — ადგილობრივ გიდ პაატა ღუდუშაურთან ერთად.",
+        "hero.ctaPrimary": "ონლაინ დაჯავშნა",
+        "hero.ctaSecondary": "ტურების ნახვა",
+        "hero.stat1Title": "ფიქსირებული",
+        "hero.stat1Sub": "ფარული ხარჯების გარეშე",
+        "hero.stat2Title": "პირადი & ჯგუფი",
+        "hero.stat2Sub": "მოქნილი ფორმატი",
+        "hero.stat3Title": "5 მარშრუტი",
+        "hero.stat3Sub": "ცხენის ტური ყაზბეგში",
+        "hero.stat4Title": "100% ადგილობრივი",
+        "hero.stat4Sub": "პირდაპირი დაჯავშნა",
+        "tours.eyebrow": "საქართველოს მიმართულებები",
+        "tours.title": "პოპულარული ტურები",
+        "tours.subtitle": "აირჩიეთ თქვენთვის სასურველი ფორმატი — ინდივიდუალური ტური მთლიანი მანქანით ან ჯგუფური გასვლა პერსონაზე.",
+        "offer.private": "ინდივიდუალური (1–4)",
+        "offer.group": "ჯგუფური (8+ პერს.)",
+        "tours.bannerPrivate": "ინდივიდუალური ტური: ფასი მოცემულია მთლიან ტურზე / ავტომობილზე (1–4 ადამიანამდე). მოქნილი გრაფიკი და სასტუმროდან წაყვანა.",
+        "tours.bannerGroup": "ჯგუფური ტური: ფასი მოცემულია 1 ადამიანზე (მინიმუმ 8 მონაწილე). კომფორტული მიკროავტობუსი და გიდი.",
+        "tours.unitPrivate": "მთლიანი ტური (1–4 პერს.)",
+        "tours.unitGroup": "1 ადამიანზე (8+ ჯგუფი)",
+        "horses.eyebrow": "ყაზბეგი · ელიას მთა · სიონი · ჯუთა · თრუსო",
+        "horses.title": "საცხენოსნო ტურები ყაზბეგში",
+        "horses.subtitle": "მშვიდი, გაწვრთნილი ცხენები და ადგილობრივი გამყოლი — შესაფერისია როგორც დამწყებთათვის, ისე გამოცდილი მხედრებისთვის.",
+        "horses.modePrivate": "ინდივიდუალური (1–2 მხედარი)",
+        "horses.modeGroup": "ჯგუფური (3+ მხედარი)",
+        "horses.unitPrivate": "1 მხედარი (პირადი გამყოლით)",
+        "horses.unitGroup": "1 მხედარი (3+ ჯგუფში)",
+        "horses.calcTitle": "ცხენის ტურის სწრაფი კალკულატორი",
+        "horses.calcSub": "აირჩიეთ მარშრუტი და მხედრების რაოდენობა ზუსტი ფასის გასაგებად.",
+        "horses.calcRoute": "მარშრუტი",
+        "horses.calcRiders": "მხედრების რაოდენობა",
+        "stays.eyebrow": "დასვენება მთაში",
+        "stays.title": "სასტუმროები და კოტეჯები",
+        "stays.subtitle": "დაჯავშნეთ კომფორტული კოტეჯები და სასტუმროები ყაზბეგში, სიონსა და ჯუთაში — ფასი მოცემულია 1 ღამეზე.",
+        "stays.all": "ყველა",
+        "stays.cottages": "კოტეჯები",
+        "stays.hotels": "სასტუმროები",
+        "stays.badgeCottage": "კოტეჯი",
+        "stays.badgeHotel": "სასტუმრო",
+        "stays.perNight": "/ ღამე",
+        "stays.upTo": "მდე სტუმარი",
+        "transfers.eyebrow": "კომფორტული ავტოპარკი",
+        "transfers.title": "ფიქსირებული ტრანსფერები",
+        "transfers.subtitle": "ზუსტი ფასი მთლიან მანქანაზე ერთი მიმართულებით — საწვავის, პარკინგისა და აეროპორტში დახვედრის ჩათვლით.",
+        "transfers.colRoute": "მიმართულება",
+        "transfers.colTime": "დრო",
+        "transfers.colSedan": "სედანი (1–3 პერს.)",
+        "transfers.colVan": "მინივენი / 4x4 (4–6 პერს.)",
+        "transfers.colAction": "დაჯავშნა",
+        "inc.eyebrow": "გამჭვირვალე პირობები",
+        "inc.title": "რა შედის და რა არ შედის ფასში",
+        "inc.yesTitle": "ფასში შედის",
+        "inc.yes1": "კომფორტული ტრანსპორტი, საწვავი და გამოცდილი მძღოლი/გიდი.",
+        "inc.yes2": "ინდივიდუალურ ტურზე — სასტუმროდან წაყვანა და მოქნილი გაჩერებები.",
+        "inc.yes3": "საცხენოსნო ტურზე — გაწვრთნილი ცხენი, აღჭურვილობა და გამყოლი.",
+        "inc.yes4": "ჯავშნის უფასო გაუქმება გასვლამდე 24 საათით ადრე.",
+        "inc.noTitle": "ცალკე ანგარიშდება",
+        "inc.no1": "მუზეუმების, კანიონებისა და მღვიმეების შესასვლელი ბილეთები (მარტვილი, პრომეთე და სხვ.).",
+        "inc.no2": "კვება, სადილი და ღვინის დეგუსტაცია (თუ კონკრეტულად არ არის მითითებული).",
+        "inc.no3": "მრავალდღიან ტურებზე სასტუმრო (შეგიძლიათ ცალკე შეარჩიოთ ჩვენს კატალოგში).",
+        "inc.no4": "ანგარიშსწორება ხდება ადგილზე (ნაღდი ან საბანკო გადარიცხვით) დადასტურების შემდეგ.",
+        "footer.desc": "ტურები, საცხენოსნო მარშრუტები, კოტეჯები და ტრანსფერები საქართველოში — პაატა ღუდუშაური.",
+        "footer.photoCredit": "ფოტოები: Wikimedia Commons (CC BY-SA)",
+        "contact.emailBtn": "მოგვწერეთ ელფოსტაზე",
+        "contact.modalTitle": "მოგვწერეთ შეტყობინება",
+        "contact.modalSub": "გიპასუხებთ უმოკლეს დროში",
+        "contact.directEmail": "პირდაპირი ელფოსტა",
+        "contact.copyBtn": "კოპირება",
+        "contact.copied": "ელფოსტა დაკოპირდა!",
+        "contact.openGmail": "Gmail-ში გახსნა ↗",
+        "contact.openMailApp": "მეილ აპით ✉️",
+        "contact.phoneOpt": "ტელეფონი (არასავალდ.)",
+        "contact.messageLabel": "შეტყობინება *",
+        "contact.sendBtn": "შეტყობინების გაგზავნა",
+        "contact.successTitle": "შეტყობინება გაიგზავნა!",
+        "contact.successDesc": "მადლობა მოწერისთვის — მალე გიპასუხებთ მითითებულ ელფოსტაზე.",
+        "btn.book": "დაჯავშნა",
+        "cat.tour": "ტური",
+        "cat.horse": "ცხენის ტური",
+        "cat.stay": "სასტუმრო / კოტეჯი",
+        "cat.transfer": "ტრანსფერი",
+        "cat.inquiry": "შეტყობინება",
+        "form.title": "ჯავშნის გაფორმება",
+        "form.sub": "უფასო გაუქმება 24 სთ-ით ადრე · წინასწარი გადახდის გარეშე",
+        "form.category": "კატეგორია",
+        "form.chooseService": "აირჩიეთ სერვისი",
+        "form.selected": "არჩეული სერვისი",
+        "form.format": "ფორმატი",
+        "form.date": "თარიღი *",
+        "form.time": "სასურველი დრო",
+        "form.guests": "სტუმრები *",
+        "form.checkIn": "შემოსვლა (Check-in) *",
+        "form.checkOut": "გასვლა (Check-out) *",
+        "form.estTotal": "სავარაუდო ჯამი",
+        "form.name": "სახელი და გვარი *",
+        "form.phone": "ტელეფონი *",
+        "form.email": "ელფოსტა *",
+        "form.notes": "დამატებითი შენიშვნა (სურვილისამებრ)",
+        "form.submit": "ჯავშნის გაგზავნა",
+        "form.successTitle": "ჯავშანი წარმატებით გაიგზავნა!",
+        "form.successDesc": "მალე დაგიკავშირდებით ელფოსტით ან ტელეფონით დეტალების დასადასტურებლად.",
+        "form.ref": "ჯავშნის კოდი:",
+        "form.close": "დახურვა",
+        "form.errDates": "გასვლის თარიღი უნდა იყოს შემოსვლის თარიღის შემდეგ.",
+        "form.stayCapWarn": "ამ ობიექტის რეკომენდებული მაქსიმუმია {max} სტუმარი — დამატებითი ადგილი დაზუსტდება დადასტურებისას.",
+        "lock.badgeToday": "🔒 დღეს ჩაკეტილია",
+        "lock.badgeUpcoming": "📅 შეზღუდული თარიღები",
+        "lock.noticeHeader": "🔒 ამ სერვისზე ჩაკეტილი პერიოდები:",
+        "lock.conflictMsg": "🔒 არჩეული დრო ჩაკეტილია ({period}). გთხოვთ აირჩიოთ სხვა თარიღი ან საათი.",
+        "lock.allDayLabel": "მთელი დღე",
+        "admin.loginTitle": "ადმინის პანელი",
+        "admin.password": "პაროლი",
+        "admin.hint": "ნაგულისხმევი პაროლი: admin123",
+        "admin.wrongPass": "პაროლი არასწორია",
+        "admin.enter": "შესვლა",
+        "admin.panelTitle": "Go Georgia Tour — ადმინის პანელი",
+        "admin.logout": "გასვლა",
+        "admin.tabBookings": "ჯავშნები",
+        "admin.tabLocks": "ჩაკეტვა / გრაფიკი",
+        "admin.tabTours": "ტურები",
+        "admin.tabHorses": "ცხენის ტურები",
+        "admin.tabStays": "სასტუმრო და კოტეჯი",
+        "admin.tabSettings": "პარამეტრები",
+        "admin.lockFormTitle": "ტურის ჩაკეტვა კონკრეტულ დროებში",
+        "admin.lockFormSub": "მითითებულ თარიღებსა ან საათებში კლიენტები ამ ტურს ვერ დაჯავშნიან.",
+        "admin.presetToday": "დღეს",
+        "admin.presetTomorrow": "ხვალ",
+        "admin.presetWeek": "1 კვირა",
+        "admin.presetMonth": "1 თვე",
+        "admin.lockTarget": "რომელი ტური ჩაიკეტოს",
+        "admin.lockStartDate": "საწყისი თარიღი *",
+        "admin.lockEndDate": "საბოლოო თარიღი *",
+        "admin.lockAllDay": "მთელი დღე ჩაკეტილია",
+        "admin.lockFromTime": "საიდან:",
+        "admin.lockToTime": "სადამდე:",
+        "admin.lockAddBtn": "🔒 ჩაკეტვის დამატება",
+        "admin.activeLocksTitle": "აქტიური ჩაკეტვები",
+        "admin.noLocks": "ჩაკეტილი პერიოდები არ არის — ყველა ტური ხელმისაწვდომია.",
+        "admin.lockErrRange": "საბოლოო თარიღი არ უნდა იყოს საწყისზე ადრე.",
+        "admin.lockErrTime": "საბოლოო საათი უნდა იყოს საწყის საათზე გვიან.",
+        "admin.lockAll": "ყველა ტური და ცხენის ტური",
+        "admin.lockAllTours": "ყველა ტური",
+        "admin.lockAllHorses": "ყველა ცხენის ტური",
+        "admin.totalBookings": "სულ ჯავშნები:",
+        "admin.exportCsv": "CSV ექსპორტი (Excel)",
+        "admin.noBookings": "ჯერ ჯავშნები არ არის.",
+        "admin.addTourTitle": "ახალი ტურის დამატება",
+        "admin.addStayTitle": "ახალი კოტეჯის ან სასტუმროს დამატება",
+        "admin.addBtn": "დამატება",
+        "admin.saveBtn": "შენახვა",
+        "admin.deleteBtn": "წაშლა",
+        "admin.setEmail": "საკონტაქტო ელფოსტა",
+        "admin.setHeroImg": "მთავარი ფოტოს მისამართი (Hero Photo)",
+        "admin.setHeroHint": "ნაგულისხმევი: ./Gemini_Generated_Image_0979d883667177b2.png",
+        "admin.setPass": "ახალი პაროლი (დატოვეთ ცარიელი თუ არ ცვლით)",
+        "admin.statusNew": "ახალი",
+        "admin.statusConfirmed": "დადასტურებული",
+        "admin.statusCancelled": "გაუქმებული",
+        "admin.saved": "ცვლილება შენახულია",
+        "admin.added": "წარმატებით დაემატა",
+        "admin.deleted": "ჩანაწერი წაიშალა",
+        "admin.confirmDelete": "დაადასტურე?",
+        "admin.dbOnline": "PostgreSQL · ონლაინ ბაზა",
+        "admin.dbLocal": "ლოკალური რეჟიმი",
+        "admin.error": "შეცდომა სერვერთან კავშირში"
+      },
+      en: {
+        "brand.sub": "Kazbegi · Georgia",
+        "nav.tours": "Tours",
+        "nav.horses": "Horseback",
+        "nav.stays": "Hotels & Cottages",
+        "nav.transfers": "Transfers",
+        "nav.included": "Included",
+        "nav.admin": "Admin",
+        "nav.book": "Book Now",
+        "hero.badge": "Kazbegi · Juta · Truso · All of Georgia",
+        "hero.title": "Discover Georgia Easily with Clear Fixed Prices",
+        "hero.subtitle": "Private and group tours, Kazbegi horseback riding, mountain cottages, and fixed-price transfers — led by local guide Paata Ghudushauri.",
+        "hero.ctaPrimary": "Book Online",
+        "hero.ctaSecondary": "Explore Tours",
+        "hero.stat1Title": "Fixed Rates",
+        "hero.stat1Sub": "No hidden fees",
+        "hero.stat2Title": "Private & Group",
+        "hero.stat2Sub": "Flexible formats",
+        "hero.stat3Title": "5 Horse Trails",
+        "hero.stat3Sub": "Kazbegi & valleys",
+        "hero.stat4Title": "100% Local",
+        "hero.stat4Sub": "Direct booking",
+        "tours.eyebrow": "Georgia Destinations",
+        "tours.title": "Popular Tours",
+        "tours.subtitle": "Choose your preferred format — a private tour per vehicle or a group trip priced per person.",
+        "offer.private": "Private (1–4 pax)",
+        "offer.group": "Group (8+ pax)",
+        "tours.bannerPrivate": "Private Tour: Price is for the entire tour / vehicle (up to 4 guests). Flexible departure time and hotel pickup included.",
+        "tours.bannerGroup": "Group Tour: Price is per person (minimum 8 participants). Comfortable minibus and guide included.",
+        "tours.unitPrivate": "per car (1–4 guests)",
+        "tours.unitGroup": "per person (8+ group)",
+        "horses.eyebrow": "Kazbegi · Mt. Elia · Sioni · Juta · Truso",
+        "horses.title": "Kazbegi Horseback Riding",
+        "horses.subtitle": "Calm, well-trained mountain horses and a local guide — great for both beginners and experienced riders.",
+        "horses.modePrivate": "Private (1–2 riders)",
+        "horses.modeGroup": "Group (3+ riders)",
+        "horses.unitPrivate": "per rider (private guide)",
+        "horses.unitGroup": "per rider (3+ group)",
+        "horses.calcTitle": "Quick Horseback Price Calculator",
+        "horses.calcSub": "Select a trail and rider count to see the exact total instantly.",
+        "horses.calcRoute": "Trail",
+        "horses.calcRiders": "Number of Riders",
+        "stays.eyebrow": "Mountain Stays",
+        "stays.title": "Hotels & Cottages",
+        "stays.subtitle": "Book cozy wooden cottages and mountain hotels in Kazbegi, Sioni, and Juta — prices shown per night.",
+        "stays.all": "All",
+        "stays.cottages": "Cottages",
+        "stays.hotels": "Hotels",
+        "stays.badgeCottage": "Cottage",
+        "stays.badgeHotel": "Hotel",
+        "stays.perNight": "/ night",
+        "stays.upTo": "guests max",
+        "transfers.eyebrow": "Reliable Fleet",
+        "transfers.title": "Fixed-Price Transfers",
+        "transfers.subtitle": "Transparent one-way rates per vehicle including fuel, parking, and airport meet & greet.",
+        "transfers.colRoute": "Route",
+        "transfers.colTime": "Duration",
+        "transfers.colSedan": "Sedan (1–3 pax)",
+        "transfers.colVan": "Minivan / 4x4 (4–6 pax)",
+        "transfers.colAction": "Book",
+        "inc.eyebrow": "Transparent Terms",
+        "inc.title": "What's Included & Excluded",
+        "inc.yesTitle": "Included in Price",
+        "inc.yes1": "Comfortable vehicle, fuel, and an experienced local driver/guide.",
+        "inc.yes2": "Hotel pickup and flexible photo stops on private tours.",
+        "inc.yes3": "Trained horse, riding gear, and local instructor on horseback routes.",
+        "inc.yes4": "Free cancellation up to 24 hours before departure.",
+        "inc.noTitle": "Paid Separately",
+        "inc.no1": "Entrance tickets to canyons, caves, and museums (Martvili, Prometheus, etc.).",
+        "inc.no2": "Meals, lunch, and winery tastings unless explicitly stated.",
+        "inc.no3": "Overnight accommodation on multi-day tours (bookable separately above).",
+        "inc.no4": "Payment is settled on the spot (cash or bank transfer) after confirmation.",
+        "footer.desc": "Tours, horseback riding, mountain cottages, and transfers across Georgia — Paata Ghudushauri.",
+        "footer.photoCredit": "Photos: Wikimedia Commons (CC BY-SA)",
+        "contact.emailBtn": "Email Us",
+        "contact.modalTitle": "Send Us a Message",
+        "contact.modalSub": "We will get back to you shortly",
+        "contact.directEmail": "Direct Email",
+        "contact.copyBtn": "Copy",
+        "contact.copied": "Email copied!",
+        "contact.openGmail": "Open in Gmail ↗",
+        "contact.openMailApp": "Mail App ✉️",
+        "contact.phoneOpt": "Phone (optional)",
+        "contact.messageLabel": "Message *",
+        "contact.sendBtn": "Send Message",
+        "contact.successTitle": "Message Sent!",
+        "contact.successDesc": "Thank you for reaching out — we will reply to your email shortly.",
+        "btn.book": "Book",
+        "cat.tour": "Tour",
+        "cat.horse": "Horseback",
+        "cat.stay": "Hotel / Cottage",
+        "cat.transfer": "Transfer",
+        "cat.inquiry": "Message",
+        "form.title": "Complete Your Booking",
+        "form.sub": "Free cancellation up to 24 hrs prior · No prepayment required",
+        "form.category": "Category",
+        "form.chooseService": "Select Service",
+        "form.selected": "Selected Service",
+        "form.format": "Format",
+        "form.date": "Date *",
+        "form.time": "Preferred Time",
+        "form.guests": "Guests *",
+        "form.checkIn": "Check-in *",
+        "form.checkOut": "Check-out *",
+        "form.estTotal": "Estimated Total",
+        "form.name": "Full Name *",
+        "form.phone": "Phone *",
+        "form.email": "Email *",
+        "form.notes": "Additional Notes (optional)",
+        "form.submit": "Submit Booking",
+        "form.successTitle": "Booking Submitted!",
+        "form.successDesc": "We will contact you shortly via email or phone to confirm all details.",
+        "form.ref": "Booking Ref:",
+        "form.close": "Close",
+        "form.errDates": "Check-out date must be after check-in date.",
+        "form.stayCapWarn": "Recommended maximum is {max} guests — extra capacity will be confirmed with you.",
+        "lock.badgeToday": "🔒 Locked today",
+        "lock.badgeUpcoming": "📅 Restricted dates",
+        "lock.noticeHeader": "🔒 Blocked dates/times for this service:",
+        "lock.conflictMsg": "🔒 Selected date/time is locked ({period}). Please choose another date or time.",
+        "lock.allDayLabel": "Full day",
+        "admin.loginTitle": "Admin Panel",
+        "admin.password": "Password",
+        "admin.hint": "Default password: admin123",
+        "admin.wrongPass": "Incorrect password",
+        "admin.enter": "Sign In",
+        "admin.panelTitle": "Go Georgia Tour — Admin Panel",
+        "admin.logout": "Logout",
+        "admin.tabBookings": "Bookings",
+        "admin.tabLocks": "Locks / Schedule",
+        "admin.tabTours": "Tours",
+        "admin.tabHorses": "Horseback",
+        "admin.tabStays": "Hotels & Cottages",
+        "admin.tabSettings": "Settings",
+        "admin.lockFormTitle": "Lock Tours for Specific Dates / Times",
+        "admin.lockFormSub": "Clients will be unable to book the selected tour during these dates or hours.",
+        "admin.presetToday": "Today",
+        "admin.presetTomorrow": "Tomorrow",
+        "admin.presetWeek": "1 Week",
+        "admin.presetMonth": "1 Month",
+        "admin.lockTarget": "Service to Lock",
+        "admin.lockStartDate": "Start Date *",
+        "admin.lockEndDate": "End Date *",
+        "admin.lockAllDay": "Locked all day",
+        "admin.lockFromTime": "From:",
+        "admin.lockToTime": "To:",
+        "admin.lockAddBtn": "🔒 Add Lock",
+        "admin.activeLocksTitle": "Active Locks",
+        "admin.noLocks": "No active locks — all tours are open for booking.",
+        "admin.lockErrRange": "End date cannot be earlier than start date.",
+        "admin.lockErrTime": "End time must be after start time.",
+        "admin.lockAll": "All Tours & Horseback Rides",
+        "admin.lockAllTours": "All Tours",
+        "admin.lockAllHorses": "All Horseback Rides",
+        "admin.totalBookings": "Total Bookings:",
+        "admin.exportCsv": "Export CSV (Excel)",
+        "admin.noBookings": "No bookings yet.",
+        "admin.addTourTitle": "Add New Tour",
+        "admin.addStayTitle": "Add New Cottage or Hotel",
+        "admin.addBtn": "Add",
+        "admin.saveBtn": "Save",
+        "admin.deleteBtn": "Delete",
+        "admin.setEmail": "Contact Email",
+        "admin.setHeroImg": "Hero Photo Path / URL",
+        "admin.setHeroHint": "Default: ./Gemini_Generated_Image_0979d883667177b2.png",
+        "admin.setPass": "New Password (leave blank to keep current)",
+        "admin.statusNew": "New",
+        "admin.statusConfirmed": "Confirmed",
+        "admin.statusCancelled": "Cancelled",
+        "admin.saved": "Changes saved",
+        "admin.added": "Successfully added",
+        "admin.deleted": "Item deleted",
+        "admin.confirmDelete": "Confirm?",
+        "admin.dbOnline": "PostgreSQL · Live DB",
+        "admin.dbLocal": "Local Preview Mode",
+        "admin.error": "Server connection error"
+      }
+    };
+
+    // ==================== STATE ====================
+    let currentLang = "ka";
+    let tourOfferMode = "private";
+    let horseOfferMode = "private";
+    let stayFilter = "all";
+    let pendingDeleteKey = null;
+
+    // Full-Stack API State (auto-detects Node.js + PostgreSQL backend on Render)
+    let apiConnected = false;
+    let adminToken = "";
+    try {
+      adminToken = sessionStorage.getItem("ggt_admin_token") || "";
+    } catch (err) {
+      adminToken = "";
+    }
+    let dbCache = {
+      tours: null,
+      horses: null,
+      stays: null,
+      locks: [],
+      bookings: [],
+      settings: null
+    };
+
+    // Active booking pricing metadata
+    let activeBooking = {
+      category: "tour",
+      itemId: "kazbegi",
+      titleKa: "",
+      titleEn: "",
+      privPrice: 350,
+      grpOrVanPrice: 95,
+      pricePerNight: 280,
+      maxGuests: 4
+    };
+
+    // ==================== HELPERS ====================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.ka[key] || key;
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function loadJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (err) {
+        return fallback;
+      }
+    }
+
+    function saveJSON(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (err) {
+        console.error("Storage save failed:", err);
+      }
+    }
+
+    function todayISO(offsetDays = 0) {
+      const d = new Date();
+      d.setDate(d.getDate() + offsetDays);
+      return d.toISOString().split("T")[0];
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 2800);
+    }
+
+    // ==================== DATA ACCESSORS ====================
+    function getSettings() {
+      if (apiConnected && dbCache.settings) {
+        return Object.assign({}, SITE_CONFIG, dbCache.settings);
+      }
+      const saved = loadJSON(STORAGE_KEYS.settings, {});
+      const merged = Object.assign({}, SITE_CONFIG, saved);
+      if (!merged.email) merged.email = SITE_CONFIG.email;
+      if (!merged.heroImage) merged.heroImage = SITE_CONFIG.heroImage;
+      return merged;
+    }
+
+    function getAdminPass() {
+      try {
+        return localStorage.getItem(STORAGE_KEYS.adminPass) || "admin123";
+      } catch (err) {
+        return "admin123";
+      }
+    }
+
+    function getTours() {
+      if (apiConnected && Array.isArray(dbCache.tours)) return dbCache.tours;
+      const data = loadJSON(STORAGE_KEYS.tours, null);
+      return Array.isArray(data) && data.length ? data : DEFAULT_TOURS.map(item => Object.assign({}, item));
+    }
+
+    function getHorses() {
+      if (apiConnected && Array.isArray(dbCache.horses)) return dbCache.horses;
+      const data = loadJSON(STORAGE_KEYS.horses, null);
+      return Array.isArray(data) && data.length ? data : DEFAULT_HORSE_DATA.map(item => Object.assign({}, item));
+    }
+
+    function getStays() {
+      if (apiConnected && Array.isArray(dbCache.stays)) return dbCache.stays;
+      const data = loadJSON(STORAGE_KEYS.stays, null);
+      return Array.isArray(data) && data.length ? data : DEFAULT_STAYS_DATA.map(item => Object.assign({}, item));
+    }
+
+    function getLocks() {
+      if (apiConnected) return Array.isArray(dbCache.locks) ? dbCache.locks : [];
+      const data = loadJSON(STORAGE_KEYS.locks, []);
+      return Array.isArray(data) ? data : [];
+    }
+
+    function lockMatchesService(lock, category, itemId) {
+      if (lock.targetId === "all") return category === "tour" || category === "horse";
+      if (lock.targetId === "all_tours") return category === "tour";
+      if (lock.targetId === "all_horses") return category === "horse";
+      return lock.targetType === category && lock.targetId === itemId;
+    }
+
+    function getUpcomingLocksFor(category, itemId) {
+      const today = todayISO(0);
+      return getLocks()
+        .filter(l => lockMatchesService(l, category, itemId) && l.endDate >= today)
+        .sort((a, b) => a.startDate.localeCompare(b.startDate));
+    }
+
+    function findLockConflict(category, itemId, dateStr, timeStr) {
+      if (!dateStr || (category !== "tour" && category !== "horse")) return null;
+      const locks = getLocks();
+      for (const lock of locks) {
+        if (!lockMatchesService(lock, category, itemId)) continue;
+        if (dateStr < lock.startDate || dateStr > lock.endDate) continue;
+        if (lock.allDay || !lock.startTime || !lock.endTime) return lock;
+        const chosen = timeStr || "09:00";
+        if (chosen >= lock.startTime && chosen <= lock.endTime) return lock;
+      }
+      return null;
+    }
+
+    function formatLockPeriod(lock) {
+      const datePart = lock.startDate === lock.endDate ? lock.startDate : `${lock.startDate} → ${lock.endDate}`;
+      const timePart = lock.allDay || !lock.startTime || !lock.endTime
+        ? t("lock.allDayLabel")
+        : `${lock.startTime}–${lock.endTime}`;
+      return `${datePart} · ${timePart}`;
+    }
+
+    function getLockTargetLabel(lock) {
+      if (lock.targetId === "all") return t("admin.lockAll");
+      if (lock.targetId === "all_tours") return t("admin.lockAllTours");
+      if (lock.targetId === "all_horses") return t("admin.lockAllHorses");
+      if (lock.targetType === "tour") {
+        const found = getTours().find(x => x.id === lock.targetId);
+        if (found) return currentLang === "ka" ? found.titleKa : found.titleEn;
+      }
+      if (lock.targetType === "horse") {
+        const found = getHorses().find(x => x.id === lock.targetId);
+        if (found) return currentLang === "ka" ? found.titleKa : found.titleEn;
+      }
+      return lock.targetId;
+    }
+
+    function getBookings() {
+      if (apiConnected) return Array.isArray(dbCache.bookings) ? dbCache.bookings : [];
+      const data = loadJSON(STORAGE_KEYS.bookings, []);
+      return Array.isArray(data) ? data : [];
+    }
+
+    // ==================== FULL-STACK API CLIENT ====================
+    async function apiFetch(path, options = {}) {
+      const headers = Object.assign({ "Content-Type": "application/json" }, options.headers || {});
+      if (adminToken) headers.Authorization = `Bearer ${adminToken}`;
+      const res = await fetch(path, Object.assign({}, options, { headers }));
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        const err = new Error(data.error || `HTTP ${res.status}`);
+        err.status = res.status;
+        throw err;
+      }
+      return data;
+    }
+
+    async function syncPublicDataFromServer() {
+      if (!window.location.protocol.startsWith("http")) return;
+      try {
+        const res = await fetch("/api/data", { headers: { Accept: "application/json" } });
+        const contentType = (res.headers && res.headers.get("content-type")) || "";
+        if (!res.ok || !contentType.includes("application/json")) return;
+        const data = await res.json();
+        if (data && Array.isArray(data.tours)) {
+          apiConnected = true;
+          dbCache.tours = data.tours;
+          dbCache.horses = Array.isArray(data.horses) ? data.horses : DEFAULT_HORSE_DATA;
+          dbCache.stays = Array.isArray(data.stays) ? data.stays : DEFAULT_STAYS_DATA;
+          dbCache.locks = Array.isArray(data.locks) ? data.locks : [];
+          dbCache.settings = data.settings || SITE_CONFIG;
+          updateDbModeBadge();
+          applyTranslations();
+        }
+      } catch (err) {
+        apiConnected = false;
+      }
+    }
+
+    function updateDbModeBadge() {
+      const badge = document.getElementById("dbModeBadge");
+      const logoutBtn = document.getElementById("adminLogoutBtn");
+      if (badge) {
+        badge.textContent = apiConnected ? t("admin.dbOnline") : t("admin.dbLocal");
+        badge.classList.toggle("bg-emerald-500/25", apiConnected);
+        badge.classList.toggle("text-emerald-100", apiConnected);
+      }
+      if (logoutBtn) {
+        logoutBtn.classList.toggle("hidden", !apiConnected || !adminToken);
+      }
+    }
+
+    function logoutAdmin() {
+      adminToken = "";
+      try { sessionStorage.removeItem("ggt_admin_token"); } catch (err) {}
+      closeAdminPanel();
+      updateDbModeBadge();
+    }
+
+    function applySiteVisualSettings() {
+      const s = getSettings();
+      const emailLink = document.getElementById("footerEmailLink");
+      const emailText = document.getElementById("footerEmailText");
+      const modalEmailText = document.getElementById("contactModalEmailText");
+      const gmailBtn = document.getElementById("contactGmailBtn");
+      const mailtoBtn = document.getElementById("contactMailtoBtn");
+      const heroImg = document.getElementById("heroBgImg");
+
+      if (emailLink) emailLink.href = `mailto:${s.email}`;
+      if (emailText) emailText.textContent = s.email;
+      if (modalEmailText) modalEmailText.textContent = s.email;
+      if (gmailBtn) gmailBtn.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(s.email)}&su=${encodeURIComponent("Go Georgia Tour Inquiry")}`;
+      if (mailtoBtn) mailtoBtn.href = `mailto:${s.email}?subject=Go%20Georgia%20Tour%20Inquiry`;
+
+      if (heroImg) {
+        const currentAttr = heroImg.getAttribute("src");
+        if (s.heroImage && heroImg.dataset.appliedSrc !== s.heroImage) {
+          heroImg.dataset.appliedSrc = s.heroImage;
+          if (currentAttr !== s.heroImage) {
+            heroImg.dataset.fallbackStep = "0";
+            heroImg.src = s.heroImage;
+          }
+        }
+        if (heroImg.complete && heroImg.naturalWidth === 0) {
+          window.handleHeroImageFallback(heroImg);
+        }
+      }
+    }
+
+    // ==================== RENDER PUBLIC SECTIONS ====================
+    function renderTours() {
+      const grid = document.getElementById("toursGrid");
+      const banner = document.getElementById("tourFormatBannerText");
+      if (!grid) return;
+
+      if (banner) {
+        banner.textContent = tourOfferMode === "private" ? t("tours.bannerPrivate") : t("tours.bannerGroup");
+      }
+
+      document.querySelectorAll(".tour-mode-btn").forEach(btn => {
+        const active = btn.dataset.tourMode === tourOfferMode;
+        btn.classList.toggle("tab-active", active);
+        btn.classList.toggle("tab-inactive", !active);
+      });
+
+      const tours = getTours();
+      const today = todayISO(0);
+      grid.innerHTML = tours.map(item => {
+        const title = currentLang === "ka" ? item.titleKa : item.titleEn;
+        const desc = currentLang === "ka" ? item.descKa : item.descEn;
+        const inc = currentLang === "ka" ? item.includesKa : item.includesEn;
+        const dur = currentLang === "ka" ? item.durationKa : item.durationEn;
+        const price = tourOfferMode === "private" ? item.privatePrice : item.groupPrice;
+        const unit = tourOfferMode === "private" ? t("tours.unitPrivate") : t("tours.unitGroup");
+        const upcomingLocks = getUpcomingLocksFor("tour", item.id);
+        const lockedToday = upcomingLocks.some(l => l.startDate <= today && l.endDate >= today && l.allDay);
+        const lockBadgeHtml = lockedToday
+          ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-red-600/95 text-white text-[11px] font-extrabold shadow-sm">${escapeHtml(t("lock.badgeToday"))}</span>`
+          : upcomingLocks.length
+            ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amber-500/95 text-white text-[11px] font-extrabold shadow-sm">${escapeHtml(t("lock.badgeUpcoming"))}</span>`
+            : "";
+
+        return `
+          <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="relative h-48 bg-slate-200 overflow-hidden">
+              <img src="${escapeHtml(item.image)}" ${getCardImageAttrs(item.id)} alt="${escapeHtml(title)}" loading="lazy" onerror="handleCardImageFallback(this)" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-slate-900/75 backdrop-blur-sm text-white text-xs font-bold">${escapeHtml(dur)}</span>
+              ${lockBadgeHtml}
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="text-lg font-extrabold text-slate-900 leading-snug">${escapeHtml(title)}</h3>
+              <p class="text-sm text-slate-600 mt-2">${escapeHtml(desc)}</p>
+              <p class="text-xs text-emerald-800 bg-emerald-50 rounded-xl px-3 py-2 mt-3 font-medium">✓ ${escapeHtml(inc)}</p>
+              <div class="mt-auto pt-5 flex items-end justify-between gap-3 border-t border-slate-100">
+                <div>
+                  <div class="text-2xl font-extrabold text-forest">${price} ₾</div>
+                  <div class="text-[11px] font-semibold text-slate-500">${escapeHtml(unit)}</div>
+                </div>
+                <button type="button" onclick="openBookingForTour('${escapeHtml(item.id)}')" class="px-4 py-2.5 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs sm:text-sm font-bold transition whitespace-nowrap">
+                  ${escapeHtml(t("btn.book"))}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderHorses() {
+      const grid = document.getElementById("horsesGrid");
+      const calcSelect = document.getElementById("horseCalcRoute");
+      if (!grid) return;
+
+      document.querySelectorAll(".horse-mode-btn").forEach(btn => {
+        const active = btn.dataset.horseMode === horseOfferMode;
+        btn.classList.toggle("tab-active", active);
+        btn.classList.toggle("tab-inactive", !active);
+      });
+
+      const horses = getHorses();
+      const today = todayISO(0);
+      const defaultHorseMap = Object.fromEntries(DEFAULT_HORSE_DATA.map(h => [h.id, h.image]));
+
+      grid.innerHTML = horses.map(item => {
+        const title = currentLang === "ka" ? item.titleKa : item.titleEn;
+        const desc = currentLang === "ka" ? item.descKa : item.descEn;
+        const dur = currentLang === "ka" ? item.durationKa : item.durationEn;
+        const price = horseOfferMode === "private" ? item.privatePrice : item.groupPrice;
+        const unit = horseOfferMode === "private" ? t("horses.unitPrivate") : t("horses.unitGroup");
+        const imgUrl = item.image || defaultHorseMap[item.id] || SITE_CONFIG.heroFallbackUrl;
+        const upcomingLocks = getUpcomingLocksFor("horse", item.id);
+        const lockedToday = upcomingLocks.some(l => l.startDate <= today && l.endDate >= today && l.allDay);
+        const lockBadgeHtml = lockedToday
+          ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-red-600/95 text-white text-[11px] font-extrabold shadow-sm">${escapeHtml(t("lock.badgeToday"))}</span>`
+          : upcomingLocks.length
+            ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amber-500/95 text-white text-[11px] font-extrabold shadow-sm">${escapeHtml(t("lock.badgeUpcoming"))}</span>`
+            : "";
+
+        return `
+          <article class="bg-sand rounded-3xl overflow-hidden border border-slate-200/90 hover:border-forest/40 hover:shadow-md transition flex flex-col">
+            <div class="relative h-44 bg-slate-200 overflow-hidden">
+              <img src="${escapeHtml(imgUrl)}" ${getCardImageAttrs(item.id)} alt="${escapeHtml(title)}" loading="lazy" onerror="handleCardImageFallback(this)" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-100/95 backdrop-blur-sm text-amberbrand-dark text-xs font-bold shadow-sm">🐎 ${escapeHtml(dur)}</span>
+              ${lockBadgeHtml}
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${escapeHtml(title)}</h3>
+              <p class="text-sm text-slate-600 mt-1.5 flex-1">${escapeHtml(desc)}</p>
+              <div class="mt-4 pt-4 border-t border-slate-200/80 flex items-end justify-between gap-3">
+                <div>
+                  <div class="text-xl font-extrabold text-forest">${price} ₾</div>
+                  <div class="text-[11px] font-semibold text-slate-500">${escapeHtml(unit)}</div>
+                </div>
+                <button type="button" onclick="openBookingForHorse('${escapeHtml(item.id)}')" class="px-4 py-2 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs font-bold transition whitespace-nowrap">
+                  ${escapeHtml(t("btn.book"))}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      // Populate Horseback Calculator Dropdown
+      if (calcSelect) {
+        const prev = calcSelect.value;
+        calcSelect.innerHTML = horses.map(h => {
+          const label = currentLang === "ka" ? `${h.titleKa} (${h.durationKa})` : `${h.titleEn} (${h.durationEn})`;
+          return `<option value="${escapeHtml(h.id)}">${escapeHtml(label)}</option>`;
+        }).join("");
+        if (prev && horses.some(h => h.id === prev)) calcSelect.value = prev;
+        updateHorseCalculator();
+      }
+    }
+
+    function updateHorseCalculator() {
+      const sel = document.getElementById("horseCalcRoute");
+      const ridersEl = document.getElementById("horseCalcRiders");
+      const totalEl = document.getElementById("horseCalcTotal");
+      const formulaEl = document.getElementById("horseCalcFormula");
+      if (!sel || !ridersEl || !totalEl) return;
+
+      const horses = getHorses();
+      const route = horses.find(h => h.id === sel.value) || horses[0];
+      if (!route) return;
+
+      const riders = Math.max(1, Number(ridersEl.value) || 1);
+      const isGroup = riders >= 3;
+      const rate = isGroup ? route.groupPrice : route.privatePrice;
+      const total = riders * rate;
+
+      totalEl.textContent = `${total} ₾`;
+      if (formulaEl) {
+        const modeLabel = isGroup
+          ? (currentLang === "ka" ? "ჯგუფური ტარიფი" : "Group rate")
+          : (currentLang === "ka" ? "ინდივიდუალური ტარიფი" : "Private rate");
+        formulaEl.textContent = `${riders} × ${rate} ₾ (${modeLabel})`;
+      }
+    }
+
+    function renderStays() {
+      const grid = document.getElementById("staysGrid");
+      if (!grid) return;
+
+      document.querySelectorAll(".stay-filter-btn").forEach(btn => {
+        const active = btn.dataset.stayFilter === stayFilter;
+        btn.classList.toggle("tab-active", active);
+        btn.classList.toggle("tab-inactive", !active);
+      });
+
+      const stays = getStays().filter(item => stayFilter === "all" || item.type === stayFilter);
+      const defaultStayMap = Object.fromEntries(DEFAULT_STAYS_DATA.map(s => [s.id, s.image]));
+
+      grid.innerHTML = stays.map(item => {
+        const title = currentLang === "ka" ? item.titleKa : item.titleEn;
+        const desc = currentLang === "ka" ? item.descKa : item.descEn;
+        const loc = currentLang === "ka" ? item.locationKa : item.locationEn;
+        const amenities = currentLang === "ka" ? (item.amenitiesKa || []) : (item.amenitiesEn || []);
+        const typeLabel = item.type === "hotel" ? t("stays.badgeHotel") : t("stays.badgeCottage");
+        const imgUrl = item.image || defaultStayMap[item.id] || SITE_CONFIG.heroFallbackUrl;
+
+        return `
+          <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="relative h-44 bg-slate-200 overflow-hidden">
+              <img src="${escapeHtml(imgUrl)}" ${getCardImageAttrs(item.id)} alt="${escapeHtml(title)}" loading="lazy" onerror="handleCardImageFallback(this)" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-forest text-[11px] font-extrabold shadow-sm">${escapeHtml(typeLabel)}</span>
+              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/75 text-white text-[11px] font-semibold">📍 ${escapeHtml(loc)}</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">${escapeHtml(title)}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1.5">${escapeHtml(desc)}</p>
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                ${amenities.map(a => `<span class="px-2 py-0.5 rounded-lg bg-sand border border-slate-200 text-[11px] font-semibold text-slate-600">${escapeHtml(a)}</span>`).join("")}
+              </div>
+              <div class="mt-auto pt-4 flex items-end justify-between gap-2 border-t border-slate-100">
+                <div>
+                  <div class="text-xl font-extrabold text-forest">${item.pricePerNight} ₾ <span class="text-xs font-semibold text-slate-500">${escapeHtml(t("stays.perNight"))}</span></div>
+                  <div class="text-[11px] font-semibold text-slate-500">👥 ${item.maxGuests} ${escapeHtml(t("stays.upTo"))}</div>
+                </div>
+                <button type="button" onclick="openBookingForStay('${escapeHtml(item.id)}')" class="px-3.5 py-2 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs font-bold transition whitespace-nowrap">
+                  ${escapeHtml(t("btn.book"))}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderTransfers() {
+      const tbody = document.getElementById("transfersTableBody");
+      if (!tbody) return;
+
+      tbody.innerHTML = TRANSFERS_DATA.map(tr => {
+        const route = currentLang === "ka" ? tr.routeKa : tr.routeEn;
+        const dur = currentLang === "ka" ? tr.timeKa : tr.timeEn;
+        return `
+          <tr class="hover:bg-slate-50/80 transition">
+            <td class="py-4 px-5 font-bold text-slate-900">${escapeHtml(route)}</td>
+            <td class="py-4 px-4 text-slate-600 whitespace-nowrap">${escapeHtml(dur)}</td>
+            <td class="py-4 px-4 font-extrabold text-forest whitespace-nowrap">${tr.sedan} ₾</td>
+            <td class="py-4 px-4 font-extrabold text-forest whitespace-nowrap">${tr.van} ₾</td>
+            <td class="py-4 px-5 text-right">
+              <button type="button" onclick="openBookingForTransfer('${escapeHtml(tr.id)}')" class="px-4 py-2 rounded-xl bg-forest hover:bg-forest-dark text-white text-xs font-bold transition whitespace-nowrap">
+                ${escapeHtml(t("btn.book"))}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    // ==================== BOOKING MODAL LOGIC ====================
+    function populateOfferTypeOptions(category, selectedValue) {
+      const sel = document.getElementById("bookOfferType");
+      if (!sel) return;
+      if (category === "tour") {
+        sel.innerHTML = `
+          <option value="private">${escapeHtml(t("offer.private"))}</option>
+          <option value="group">${escapeHtml(t("offer.group"))}</option>
+        `;
+      } else if (category === "horse") {
+        sel.innerHTML = `
+          <option value="private">${escapeHtml(t("horses.modePrivate"))}</option>
+          <option value="group">${escapeHtml(t("horses.modeGroup"))}</option>
+        `;
+      } else if (category === "transfer") {
+        sel.innerHTML = `
+          <option value="private">${escapeHtml(t("transfers.colSedan"))}</option>
+          <option value="group">${escapeHtml(t("transfers.colVan"))}</option>
+        `;
+      }
+      if (selectedValue) sel.value = selectedValue;
+    }
+
+    function populateGenericItemSelect(category) {
+      const itemSel = document.getElementById("bookingItemSelect");
+      if (!itemSel) return;
+      let items = [];
+      if (category === "tour") {
+        items = getTours().map(x => ({ id: x.id, label: currentLang === "ka" ? x.titleKa : x.titleEn }));
+      } else if (category === "horse") {
+        items = getHorses().map(x => ({ id: x.id, label: currentLang === "ka" ? x.titleKa : x.titleEn }));
+      } else if (category === "stay") {
+        items = getStays().map(x => ({ id: x.id, label: currentLang === "ka" ? x.titleKa : x.titleEn }));
+      } else {
+        items = TRANSFERS_DATA.map(x => ({ id: x.id, label: currentLang === "ka" ? x.routeKa : x.routeEn }));
+      }
+      itemSel.innerHTML = items.map(i => `<option value="${escapeHtml(i.id)}">${escapeHtml(i.label)}</option>`).join("");
+      if (items[0]) applySelectedItemToBooking(category, items[0].id);
+    }
+
+    function applySelectedItemToBooking(category, itemId, presetOfferType, presetGuests) {
+      activeBooking.category = category;
+      activeBooking.itemId = itemId;
+
+      const offerWrap = document.getElementById("offerTypeWrap");
+      const singleDateRow = document.getElementById("singleDateRow");
+      const stayDateRow = document.getElementById("stayDateRow");
+      const serviceInput = document.getElementById("bookServiceName");
+      const isStay = category === "stay";
+
+      // Toggle required attributes so hidden inputs never block form submission
+      document.getElementById("bookDate").required = !isStay;
+      document.getElementById("bookGuests").required = !isStay;
+      document.getElementById("bookCheckIn").required = isStay;
+      document.getElementById("bookCheckOut").required = isStay;
+      document.getElementById("bookStayGuests").required = isStay;
+
+      if (category === "tour") {
+        const item = getTours().find(x => x.id === itemId) || getTours()[0];
+        if (!item) return;
+        activeBooking.titleKa = item.titleKa;
+        activeBooking.titleEn = item.titleEn;
+        activeBooking.privPrice = item.privatePrice;
+        activeBooking.grpOrVanPrice = item.groupPrice;
+        offerWrap.classList.remove("hidden");
+        singleDateRow.classList.remove("hidden");
+        stayDateRow.classList.add("hidden");
+        populateOfferTypeOptions("tour", presetOfferType || tourOfferMode);
+        document.getElementById("bookGuests").value = presetGuests || ((presetOfferType || tourOfferMode) === "group" ? 8 : 2);
+      } else if (category === "horse") {
+        const item = getHorses().find(x => x.id === itemId) || getHorses()[0];
+        if (!item) return;
+        activeBooking.titleKa = item.titleKa;
+        activeBooking.titleEn = item.titleEn;
+        activeBooking.privPrice = item.privatePrice;
+        activeBooking.grpOrVanPrice = item.groupPrice;
+        offerWrap.classList.remove("hidden");
+        singleDateRow.classList.remove("hidden");
+        stayDateRow.classList.add("hidden");
+        populateOfferTypeOptions("horse", presetOfferType || horseOfferMode);
+        document.getElementById("bookGuests").value = presetGuests || ((presetOfferType || horseOfferMode) === "group" ? 3 : 2);
+      } else if (category === "stay") {
+        const item = getStays().find(x => x.id === itemId) || getStays()[0];
+        if (!item) return;
+        activeBooking.titleKa = item.titleKa;
+        activeBooking.titleEn = item.titleEn;
+        activeBooking.pricePerNight = item.pricePerNight;
+        activeBooking.maxGuests = item.maxGuests;
+        offerWrap.classList.add("hidden");
+        singleDateRow.classList.add("hidden");
+        stayDateRow.classList.remove("hidden");
+        document.getElementById("bookCheckIn").value = todayISO(1);
+        document.getElementById("bookCheckOut").value = todayISO(3);
+        document.getElementById("bookStayGuests").value = Math.min(2, item.maxGuests);
+      } else {
+        const item = TRANSFERS_DATA.find(x => x.id === itemId) || TRANSFERS_DATA[0];
+        activeBooking.titleKa = item.routeKa;
+        activeBooking.titleEn = item.routeEn;
+        activeBooking.privPrice = item.sedan;
+        activeBooking.grpOrVanPrice = item.van;
+        offerWrap.classList.remove("hidden");
+        singleDateRow.classList.remove("hidden");
+        stayDateRow.classList.add("hidden");
+        populateOfferTypeOptions("transfer", presetOfferType || "private");
+        document.getElementById("bookGuests").value = presetGuests || 2;
+      }
+
+      serviceInput.value = currentLang === "ka" ? activeBooking.titleKa : activeBooking.titleEn;
+      document.getElementById("bookDate").value = todayISO(1);
+      document.getElementById("bookDate").min = todayISO(0);
+      document.getElementById("bookTime").value = "09:00";
+      document.getElementById("bookCheckIn").min = todayISO(0);
+      document.getElementById("bookCheckOut").min = todayISO(1);
+      updateModalEstPrice();
+      updateModalLockState();
+    }
+
+    function updateModalLockState() {
+      const noticeEl = document.getElementById("bookingLockNotice");
+      const errEl = document.getElementById("bookingLockError");
+      const submitBtn = document.getElementById("bookingSubmitBtn");
+      if (!noticeEl || !errEl || !submitBtn) return;
+
+      const cat = activeBooking.category;
+      if (cat !== "tour" && cat !== "horse") {
+        noticeEl.classList.add("hidden");
+        errEl.classList.add("hidden");
+        submitBtn.disabled = false;
+        return;
+      }
+
+      const upcoming = getUpcomingLocksFor(cat, activeBooking.itemId);
+      if (upcoming.length) {
+        noticeEl.innerHTML = `
+          <div class="font-extrabold">${escapeHtml(t("lock.noticeHeader"))}</div>
+          <ul class="space-y-0.5 pl-1">
+            ${upcoming.map(l => `<li>• ${escapeHtml(formatLockPeriod(l))}${l.reason ? ` — <span class="italic">${escapeHtml(l.reason)}</span>` : ""}</li>`).join("")}
+          </ul>
+        `;
+        noticeEl.classList.remove("hidden");
+      } else {
+        noticeEl.classList.add("hidden");
+      }
+
+      const chosenDate = document.getElementById("bookDate").value;
+      const chosenTime = document.getElementById("bookTime").value;
+      const conflict = findLockConflict(cat, activeBooking.itemId, chosenDate, chosenTime);
+      if (conflict) {
+        const periodText = formatLockPeriod(conflict) + (conflict.reason ? ` · ${conflict.reason}` : "");
+        errEl.textContent = t("lock.conflictMsg").replace("{period}", periodText);
+        errEl.classList.remove("hidden");
+        submitBtn.disabled = true;
+      } else {
+        errEl.classList.add("hidden");
+        submitBtn.disabled = false;
+      }
+    }
+
+    function updateModalEstPrice() {
+      const estEl = document.getElementById("bookEstPrice");
+      const formulaEl = document.getElementById("bookFormulaText");
+      const capWarn = document.getElementById("stayCapacityWarn");
+      if (!estEl || !formulaEl) return;
+
+      const cat = activeBooking.category;
+
+      if (cat === "stay") {
+        const ci = document.getElementById("bookCheckIn").value;
+        const co = document.getElementById("bookCheckOut").value;
+        const guests = Math.max(1, Number(document.getElementById("bookStayGuests").value) || 1);
+        const nights = ci && co ? Math.round((new Date(co) - new Date(ci)) / (1000 * 60 * 60 * 24)) : 0;
+
+        if (capWarn) {
+          if (guests > (activeBooking.maxGuests || 2)) {
+            capWarn.textContent = t("form.stayCapWarn").replace("{max}", activeBooking.maxGuests || 2);
+            capWarn.classList.remove("hidden");
+          } else {
+            capWarn.classList.add("hidden");
+          }
+        }
+
+        if (nights > 0) {
+          const total = nights * (activeBooking.pricePerNight || 0);
+          const nightLabel = currentLang === "ka" ? "ღამე" : (nights === 1 ? "night" : "nights");
+          estEl.textContent = `${total} ₾`;
+          formulaEl.textContent = `${nights} ${nightLabel} × ${activeBooking.pricePerNight || 0} ₾`;
+        } else {
+          estEl.textContent = "—";
+          formulaEl.textContent = t("form.errDates");
+        }
+        return;
+      }
+
+      if (capWarn) capWarn.classList.add("hidden");
+
+      const offerType = document.getElementById("bookOfferType").value || "private";
+      const guests = Math.max(1, Number(document.getElementById("bookGuests").value) || 1);
+
+      if (cat === "tour") {
+        if (offerType === "private") {
+          estEl.textContent = `${activeBooking.privPrice} ₾`;
+          formulaEl.textContent = t("tours.unitPrivate");
+        } else {
+          const total = guests * activeBooking.grpOrVanPrice;
+          estEl.textContent = `${total} ₾`;
+          formulaEl.textContent = `${guests} × ${activeBooking.grpOrVanPrice} ₾`;
+        }
+      } else if (cat === "horse") {
+        const rate = offerType === "private" ? activeBooking.privPrice : activeBooking.grpOrVanPrice;
+        const total = guests * rate;
+        estEl.textContent = `${total} ₾`;
+        formulaEl.textContent = `${guests} × ${rate} ₾`;
+      } else {
+        const price = offerType === "private" ? activeBooking.privPrice : activeBooking.grpOrVanPrice;
+        estEl.textContent = `${price} ₾`;
+        formulaEl.textContent = offerType === "private" ? t("transfers.colSedan") : t("transfers.colVan");
+      }
+    }
+
+    function showBookingModalUI(showGenericPicker) {
+      const m = document.getElementById("bookingModal");
+      const form = document.getElementById("bookingForm");
+      const success = document.getElementById("bookingSuccess");
+      const err = document.getElementById("bookingValidationError");
+      const pickerWrap = document.getElementById("genericPickerWrap");
+      if (!m || !form) return;
+
+      form.classList.remove("hidden");
+      if (success) success.classList.add("hidden");
+      if (err) err.classList.add("hidden");
+      if (pickerWrap) pickerWrap.classList.toggle("hidden", !showGenericPicker);
+
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function openBookingModal() {
+      const catSel = document.getElementById("bookingCategorySelect");
+      if (catSel) catSel.value = "tour";
+      populateGenericItemSelect("tour");
+      showBookingModalUI(true);
+    }
+
+    function openBookingForTour(id) {
+      applySelectedItemToBooking("tour", id, tourOfferMode);
+      showBookingModalUI(false);
+    }
+
+    function openBookingForHorse(id, presetMode, presetRiders) {
+      applySelectedItemToBooking("horse", id, presetMode || horseOfferMode, presetRiders);
+      showBookingModalUI(false);
+    }
+
+    function openBookingForStay(id) {
+      applySelectedItemToBooking("stay", id);
+      showBookingModalUI(false);
+    }
+
+    function openBookingForTransfer(id) {
+      applySelectedItemToBooking("transfer", id, "private", 2);
+      showBookingModalUI(false);
+    }
+
+    function closeBookingModal() {
+      const m = document.getElementById("bookingModal");
+      if (!m) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    // ==================== CONTACT MODAL LOGIC ====================
+    function openContactModal() {
+      const m = document.getElementById("contactModal");
+      const form = document.getElementById("contactForm");
+      const success = document.getElementById("contactSuccess");
+      if (!m) return;
+      applySiteVisualSettings();
+      if (form) form.classList.remove("hidden");
+      if (success) success.classList.add("hidden");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function closeContactModal() {
+      const m = document.getElementById("contactModal");
+      if (!m) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    function copyContactEmail() {
+      const email = getSettings().email || SITE_CONFIG.email;
+      const ta = document.createElement("textarea");
+      ta.value = email;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(t("contact.copied"));
+      } catch (err) {
+        showToast(email);
+      }
+      document.body.removeChild(ta);
+    }
+
+    // ==================== ADMIN AUTH & PANEL ====================
+    function openAdminAuth() {
+      if (apiConnected && adminToken) {
+        openAdminPanel();
+        return;
+      }
+      const m = document.getElementById("adminAuthModal");
+      const err = document.getElementById("adminAuthError");
+      const inp = document.getElementById("adminPassInput");
+      if (!m) return;
+      err.classList.add("hidden");
+      inp.value = "";
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+      setTimeout(() => inp.focus(), 50);
+    }
+
+    function closeAdminAuth() {
+      const m = document.getElementById("adminAuthModal");
+      if (!m) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    async function openAdminPanel() {
+      const m = document.getElementById("adminPanelModal");
+      if (!m) return;
+      updateDbModeBadge();
+      if (apiConnected) {
+        try {
+          const data = await apiFetch("/api/admin/bookings");
+          dbCache.bookings = Array.isArray(data.bookings) ? data.bookings : [];
+        } catch (err) {
+          if (err.status === 401) {
+            adminToken = "";
+            try { sessionStorage.removeItem("ggt_admin_token"); } catch (e) {}
+            openAdminAuth();
+            return;
+          }
+          showToast(t("admin.error"));
+        }
+      }
+      renderAdminBookings();
+      renderAdminLocks();
+      renderAdminTours();
+      renderAdminHorses();
+      renderAdminStays();
+      loadSettingsToForm();
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function closeAdminPanel() {
+      const m = document.getElementById("adminPanelModal");
+      if (!m) return;
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll(".admin-tab").forEach(btn => {
+        const active = btn.dataset.atab === tabName;
+        btn.classList.toggle("admin-tab-active", active);
+        btn.classList.toggle("text-slate-600", !active);
+      });
+      document.querySelectorAll(".admin-pane").forEach(pane => {
+        pane.classList.toggle("hidden", pane.id !== `atab-${tabName}`);
+      });
+    }
+
+    function getCategoryLabel(cat) {
+      return t(`cat.${cat}`) || cat;
+    }
+
+    function renderAdminBookings() {
+      const list = document.getElementById("adminBookingsList");
+      const countEl = document.getElementById("adminBookingsCount");
+      if (!list) return;
+
+      const bookings = getBookings();
+      if (countEl) countEl.textContent = String(bookings.length);
+
+      if (!bookings.length) {
+        list.innerHTML = `<div class="p-8 text-center text-sm text-slate-500 bg-slate-50 rounded-2xl border border-dashed border-slate-200">${escapeHtml(t("admin.noBookings"))}</div>`;
+        return;
+      }
+
+      list.innerHTML = bookings.map(b => {
+        const isInquiry = b.category === "inquiry";
+        const dateInfo = b.category === "stay"
+          ? `${escapeHtml(b.checkIn || "")} → ${escapeHtml(b.checkOut || "")} (${b.nights || 1} ღამე)`
+          : isInquiry
+            ? `${escapeHtml((b.createdAt || "").slice(0, 10) || todayISO(0))}`
+            : `${escapeHtml(b.date || "—")}${b.time ? ` · ${escapeHtml(b.time)}` : ""}`;
+        const isConfirm = pendingDeleteKey === `booking:${b.id}`;
+        const statusColor = b.status === "confirmed"
+          ? "bg-emerald-100 text-emerald-800"
+          : b.status === "cancelled"
+            ? "bg-red-100 text-red-800"
+            : "bg-amber-100 text-amber-800";
+
+        return `
+          <div class="p-4 rounded-2xl border border-slate-200 bg-white flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-extrabold">${escapeHtml(b.id)}</span>
+                <span class="px-2.5 py-0.5 rounded-lg bg-emerald-50 text-forest text-[11px] font-bold">${escapeHtml(getCategoryLabel(b.category))}</span>
+                <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-bold ${statusColor}">${escapeHtml(b.offerType || "—")}</span>
+              </div>
+              <div class="font-extrabold text-sm sm:text-base text-slate-900">${escapeHtml(b.service)}</div>
+              <div class="text-xs text-slate-600">
+                ${isInquiry ? `📅 ${dateInfo}` : `📅 ${dateInfo} · 👥 ${b.guests || 1} · 💰 <strong class="text-forest">${escapeHtml(b.price || "—")}</strong>`}
+              </div>
+              <div class="text-xs text-slate-600">
+                👤 <strong>${escapeHtml(b.name)}</strong> · 📞 ${escapeHtml(b.phone)} · ✉️ ${escapeHtml(b.email || "—")}
+              </div>
+              ${b.notes ? `<div class="text-xs text-slate-500 italic">„${escapeHtml(b.notes)}“</div>` : ""}
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0">
+              <select onchange="updateBookingStatus('${escapeHtml(b.id)}', this.value)" class="px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold bg-slate-50">
+                <option value="new" ${b.status === "new" ? "selected" : ""}>${escapeHtml(t("admin.statusNew"))}</option>
+                <option value="confirmed" ${b.status === "confirmed" ? "selected" : ""}>${escapeHtml(t("admin.statusConfirmed"))}</option>
+                <option value="cancelled" ${b.status === "cancelled" ? "selected" : ""}>${escapeHtml(t("admin.statusCancelled"))}</option>
+              </select>
+              <button type="button" onclick="deleteBooking('${escapeHtml(b.id)}')" class="px-3 py-2 rounded-xl text-xs font-bold transition ${isConfirm ? "bg-red-600 text-white" : "bg-red-50 text-red-700 hover:bg-red-100"}">
+                ${escapeHtml(isConfirm ? t("admin.confirmDelete") : t("admin.deleteBtn"))}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function updateBookingStatus(id, newStatus) {
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/bookings/${encodeURIComponent(id)}`, {
+            method: "PATCH",
+            body: JSON.stringify({ status: newStatus })
+          });
+          dbCache.bookings = dbCache.bookings.map(b => (b.id === id ? Object.assign({}, b, { status: newStatus }) : b));
+          showToast(t("admin.saved"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const bookings = getBookings().map(b => (b.id === id ? Object.assign({}, b, { status: newStatus }) : b));
+      saveJSON(STORAGE_KEYS.bookings, bookings);
+      showToast(t("admin.saved"));
+    }
+
+    async function deleteBooking(id) {
+      const key = `booking:${id}`;
+      if (pendingDeleteKey !== key) {
+        pendingDeleteKey = key;
+        renderAdminBookings();
+        return;
+      }
+      pendingDeleteKey = null;
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/bookings/${encodeURIComponent(id)}`, { method: "DELETE" });
+          dbCache.bookings = dbCache.bookings.filter(b => b.id !== id);
+          renderAdminBookings();
+          showToast(t("admin.deleted"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const bookings = getBookings().filter(b => b.id !== id);
+      saveJSON(STORAGE_KEYS.bookings, bookings);
+      renderAdminBookings();
+      showToast(t("admin.deleted"));
+    }
+
+    function exportBookingsCSV() {
+      const bookings = getBookings();
+      const headers = ["ID", "Category", "Service", "OfferType", "Date", "CheckIn", "CheckOut", "Nights", "Guests", "Price", "Name", "Phone", "Email", "Notes", "Status"];
+      const esc = v => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+      const rows = bookings.map(b => [
+        b.id, b.category, b.service, b.offerType, b.date, b.checkIn, b.checkOut, b.nights, b.guests, b.price, b.name, b.phone, b.email, b.notes, b.status
+      ].map(esc).join(","));
+      const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `go-georgia-tour-bookings-${todayISO(0)}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function populateLockTargetSelect() {
+      const sel = document.getElementById("lockTargetSelect");
+      if (!sel) return;
+      const prev = sel.value;
+      const toursOpts = getTours().map(item =>
+        `<option value="tour:${escapeHtml(item.id)}">${escapeHtml(currentLang === "ka" ? item.titleKa : item.titleEn)}</option>`
+      ).join("");
+      const horsesOpts = getHorses().map(item =>
+        `<option value="horse:${escapeHtml(item.id)}">${escapeHtml(currentLang === "ka" ? item.titleKa : item.titleEn)}</option>`
+      ).join("");
+
+      sel.innerHTML = `
+        <option value="all:all_tours">${escapeHtml(t("admin.lockAllTours"))}</option>
+        <option value="all:all">${escapeHtml(t("admin.lockAll"))}</option>
+        <option value="all:all_horses">${escapeHtml(t("admin.lockAllHorses"))}</option>
+        <optgroup label="${escapeHtml(t("nav.tours"))}">${toursOpts}</optgroup>
+        <optgroup label="${escapeHtml(t("nav.horses"))}">${horsesOpts}</optgroup>
+      `;
+      if (prev && Array.from(sel.options).some(o => o.value === prev)) {
+        sel.value = prev;
+      }
+    }
+
+    function applyLockPreset(preset) {
+      const startEl = document.getElementById("lockStartDate");
+      const endEl = document.getElementById("lockEndDate");
+      if (!startEl || !endEl) return;
+      if (preset === "today") {
+        startEl.value = todayISO(0);
+        endEl.value = todayISO(0);
+      } else if (preset === "tomorrow") {
+        startEl.value = todayISO(1);
+        endEl.value = todayISO(1);
+      } else if (preset === "week") {
+        startEl.value = todayISO(0);
+        endEl.value = todayISO(7);
+      } else if (preset === "month") {
+        startEl.value = todayISO(0);
+        endEl.value = todayISO(30);
+      }
+    }
+
+    function renderAdminLocks() {
+      populateLockTargetSelect();
+      const startEl = document.getElementById("lockStartDate");
+      const endEl = document.getElementById("lockEndDate");
+      if (startEl && !startEl.value) startEl.value = todayISO(0);
+      if (endEl && !endEl.value) endEl.value = todayISO(0);
+
+      const wrap = document.getElementById("adminLocksList");
+      if (!wrap) return;
+      const locks = getLocks().slice().sort((a, b) => a.startDate.localeCompare(b.startDate));
+
+      if (!locks.length) {
+        wrap.innerHTML = `<div class="p-6 text-center text-sm text-slate-500 bg-slate-50 rounded-2xl border border-dashed border-slate-200">${escapeHtml(t("admin.noLocks"))}</div>`;
+        return;
+      }
+
+      const today = todayISO(0);
+      wrap.innerHTML = locks.map(lock => {
+        const isConfirm = pendingDeleteKey === `lock:${lock.id}`;
+        const isExpired = lock.endDate < today;
+        return `
+          <div class="p-4 rounded-2xl border ${isExpired ? "border-slate-200 bg-slate-50 opacity-70" : "border-amber-200 bg-white"} flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-lg bg-red-50 text-red-700 text-[11px] font-extrabold">🔒 ${escapeHtml(getLockTargetLabel(lock))}</span>
+                <span class="text-xs font-bold text-slate-700">📅 ${escapeHtml(formatLockPeriod(lock))}</span>
+              </div>
+              ${lock.reason ? `<div class="text-xs text-slate-500">💬 ${escapeHtml(lock.reason)}</div>` : ""}
+            </div>
+            <button type="button" onclick="deleteLockItem('${escapeHtml(lock.id)}')" class="self-start sm:self-center px-3 py-1.5 rounded-xl text-xs font-bold transition ${isConfirm ? "bg-red-600 text-white" : "bg-red-50 text-red-700 hover:bg-red-100"}">
+              ${escapeHtml(isConfirm ? t("admin.confirmDelete") : t("admin.deleteBtn"))}
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function deleteLockItem(id) {
+      const key = `lock:${id}`;
+      if (pendingDeleteKey !== key) {
+        pendingDeleteKey = key;
+        renderAdminLocks();
+        return;
+      }
+      pendingDeleteKey = null;
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/locks/${encodeURIComponent(id)}`, { method: "DELETE" });
+          dbCache.locks = dbCache.locks.filter(l => l.id !== id);
+        } catch (err) {
+          showToast(t("admin.error"));
+          return;
+        }
+      } else {
+        const updated = getLocks().filter(l => l.id !== id);
+        saveJSON(STORAGE_KEYS.locks, updated);
+      }
+      renderAdminLocks();
+      renderTours();
+      renderHorses();
+      showToast(t("admin.deleted"));
+    }
+
+    function renderAdminTours() {
+      const wrap = document.getElementById("adminToursList");
+      if (!wrap) return;
+      wrap.innerHTML = getTours().map(item => {
+        const isConfirm = pendingDeleteKey === `tour:${item.id}`;
+        return `
+          <div class="p-4 rounded-2xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="font-bold text-sm text-slate-900">${escapeHtml(currentLang === "ka" ? item.titleKa : item.titleEn)}</div>
+            <div class="flex flex-wrap items-center gap-2">
+              <label class="text-[11px] font-bold text-slate-500">ინდ. ₾
+                <input id="tp_${escapeHtml(item.id)}" type="number" min="0" value="${item.privatePrice}" class="w-20 ml-1 px-2 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-900" />
+              </label>
+              <label class="text-[11px] font-bold text-slate-500">ჯგ. ₾
+                <input id="tg_${escapeHtml(item.id)}" type="number" min="0" value="${item.groupPrice}" class="w-20 ml-1 px-2 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-900" />
+              </label>
+              <button type="button" onclick="saveTourPrices('${escapeHtml(item.id)}')" class="px-3 py-1.5 rounded-lg bg-forest text-white text-xs font-bold">${escapeHtml(t("admin.saveBtn"))}</button>
+              <button type="button" onclick="deleteTourItem('${escapeHtml(item.id)}')" class="px-3 py-1.5 rounded-lg text-xs font-bold ${isConfirm ? "bg-red-600 text-white" : "bg-red-50 text-red-700"}">
+                ${escapeHtml(isConfirm ? t("admin.confirmDelete") : t("admin.deleteBtn"))}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function saveTourPrices(id) {
+      const privVal = Math.max(0, Number(document.getElementById(`tp_${id}`).value) || 0);
+      const grpVal = Math.max(0, Number(document.getElementById(`tg_${id}`).value) || 0);
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/tours/${encodeURIComponent(id)}`, {
+            method: "PUT",
+            body: JSON.stringify({ privatePrice: privVal, groupPrice: grpVal })
+          });
+          dbCache.tours = dbCache.tours.map(item =>
+            item.id === id ? Object.assign({}, item, { privatePrice: privVal, groupPrice: grpVal }) : item
+          );
+          renderTours();
+          showToast(t("admin.saved"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const updated = getTours().map(item =>
+        item.id === id ? Object.assign({}, item, { privatePrice: privVal, groupPrice: grpVal }) : item
+      );
+      saveJSON(STORAGE_KEYS.tours, updated);
+      renderTours();
+      showToast(t("admin.saved"));
+    }
+
+    async function deleteTourItem(id) {
+      const key = `tour:${id}`;
+      if (pendingDeleteKey !== key) {
+        pendingDeleteKey = key;
+        renderAdminTours();
+        return;
+      }
+      pendingDeleteKey = null;
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/tours/${encodeURIComponent(id)}`, { method: "DELETE" });
+          dbCache.tours = dbCache.tours.filter(item => item.id !== id);
+          renderTours();
+          renderAdminTours();
+          showToast(t("admin.deleted"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const updated = getTours().filter(item => item.id !== id);
+      saveJSON(STORAGE_KEYS.tours, updated);
+      renderTours();
+      renderAdminTours();
+      showToast(t("admin.deleted"));
+    }
+
+    function renderAdminHorses() {
+      const wrap = document.getElementById("adminHorsesList");
+      if (!wrap) return;
+      wrap.innerHTML = getHorses().map(item => `
+        <div class="p-4 rounded-2xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="font-bold text-sm text-slate-900">${escapeHtml(currentLang === "ka" ? item.titleKa : item.titleEn)}</div>
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="text-[11px] font-bold text-slate-500">ინდ. ₾
+              <input id="hp_${escapeHtml(item.id)}" type="number" min="0" value="${item.privatePrice}" class="w-20 ml-1 px-2 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-900" />
+            </label>
+            <label class="text-[11px] font-bold text-slate-500">ჯგ. ₾
+              <input id="hg_${escapeHtml(item.id)}" type="number" min="0" value="${item.groupPrice}" class="w-20 ml-1 px-2 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-900" />
+            </label>
+            <button type="button" onclick="saveHorsePrices('${escapeHtml(item.id)}')" class="px-3 py-1.5 rounded-lg bg-forest text-white text-xs font-bold">${escapeHtml(t("admin.saveBtn"))}</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function saveHorsePrices(id) {
+      const privVal = Math.max(0, Number(document.getElementById(`hp_${id}`).value) || 0);
+      const grpVal = Math.max(0, Number(document.getElementById(`hg_${id}`).value) || 0);
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/horses/${encodeURIComponent(id)}`, {
+            method: "PUT",
+            body: JSON.stringify({ privatePrice: privVal, groupPrice: grpVal })
+          });
+          dbCache.horses = dbCache.horses.map(item =>
+            item.id === id ? Object.assign({}, item, { privatePrice: privVal, groupPrice: grpVal }) : item
+          );
+          renderHorses();
+          showToast(t("admin.saved"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const updated = getHorses().map(item =>
+        item.id === id ? Object.assign({}, item, { privatePrice: privVal, groupPrice: grpVal }) : item
+      );
+      saveJSON(STORAGE_KEYS.horses, updated);
+      renderHorses();
+      showToast(t("admin.saved"));
+    }
+
+    function renderAdminStays() {
+      const wrap = document.getElementById("adminStaysList");
+      if (!wrap) return;
+      wrap.innerHTML = getStays().map(item => {
+        const isConfirm = pendingDeleteKey === `stay:${item.id}`;
+        return `
+          <div class="p-4 rounded-2xl border border-slate-200 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="font-bold text-sm text-slate-900">${escapeHtml(currentLang === "ka" ? item.titleKa : item.titleEn)}</div>
+            <div class="flex flex-wrap items-center gap-2">
+              <label class="text-[11px] font-bold text-slate-500">₾ / ღამე
+                <input id="sp_${escapeHtml(item.id)}" type="number" min="0" value="${item.pricePerNight}" class="w-20 ml-1 px-2 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-900" />
+              </label>
+              <label class="text-[11px] font-bold text-slate-500">სტუმარი
+                <input id="sg_${escapeHtml(item.id)}" type="number" min="1" max="20" value="${item.maxGuests}" class="w-16 ml-1 px-2 py-1.5 rounded-lg border border-slate-300 text-xs font-bold text-slate-900" />
+              </label>
+              <button type="button" onclick="saveStayItem('${escapeHtml(item.id)}')" class="px-3 py-1.5 rounded-lg bg-forest text-white text-xs font-bold">${escapeHtml(t("admin.saveBtn"))}</button>
+              <button type="button" onclick="deleteStayItem('${escapeHtml(item.id)}')" class="px-3 py-1.5 rounded-lg text-xs font-bold ${isConfirm ? "bg-red-600 text-white" : "bg-red-50 text-red-700"}">
+                ${escapeHtml(isConfirm ? t("admin.confirmDelete") : t("admin.deleteBtn"))}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function saveStayItem(id) {
+      const priceVal = Math.max(0, Number(document.getElementById(`sp_${id}`).value) || 0);
+      const guestsVal = Math.max(1, Number(document.getElementById(`sg_${id}`).value) || 2);
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/stays/${encodeURIComponent(id)}`, {
+            method: "PUT",
+            body: JSON.stringify({ pricePerNight: priceVal, maxGuests: guestsVal })
+          });
+          dbCache.stays = dbCache.stays.map(item =>
+            item.id === id ? Object.assign({}, item, { pricePerNight: priceVal, maxGuests: guestsVal }) : item
+          );
+          renderStays();
+          showToast(t("admin.saved"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const updated = getStays().map(item =>
+        item.id === id ? Object.assign({}, item, { pricePerNight: priceVal, maxGuests: guestsVal }) : item
+      );
+      saveJSON(STORAGE_KEYS.stays, updated);
+      renderStays();
+      showToast(t("admin.saved"));
+    }
+
+    async function deleteStayItem(id) {
+      const key = `stay:${id}`;
+      if (pendingDeleteKey !== key) {
+        pendingDeleteKey = key;
+        renderAdminStays();
+        return;
+      }
+      pendingDeleteKey = null;
+      if (apiConnected) {
+        try {
+          await apiFetch(`/api/admin/stays/${encodeURIComponent(id)}`, { method: "DELETE" });
+          dbCache.stays = dbCache.stays.filter(item => item.id !== id);
+          renderStays();
+          renderAdminStays();
+          showToast(t("admin.deleted"));
+        } catch (err) {
+          showToast(t("admin.error"));
+        }
+        return;
+      }
+      const updated = getStays().filter(item => item.id !== id);
+      saveJSON(STORAGE_KEYS.stays, updated);
+      renderStays();
+      renderAdminStays();
+      showToast(t("admin.deleted"));
+    }
+
+    function loadSettingsToForm() {
+      const s = getSettings();
+      const emailEl = document.getElementById("setEmail");
+      const heroEl = document.getElementById("setHeroImg");
+      const scriptEl = document.getElementById("setScriptUrl");
+      if (emailEl) emailEl.value = s.email || SITE_CONFIG.email;
+      if (heroEl) heroEl.value = s.heroImage || SITE_CONFIG.heroImage;
+      if (scriptEl) scriptEl.value = s.scriptUrl || SITE_CONFIG.scriptUrl;
+    }
+
+    // ==================== TRANSLATION APPLICATION ====================
+    function applyTranslations() {
+      document.documentElement.lang = currentLang;
+      const langBtn = document.getElementById("langToggleBtn");
+      if (langBtn) langBtn.textContent = currentLang === "ka" ? "EN" : "ქარ";
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        el.textContent = t(key);
+      });
+
+      applySiteVisualSettings();
+      renderTours();
+      renderHorses();
+      renderStays();
+      renderTransfers();
+
+      // Keep admin tables translated if open
+      const adminModal = document.getElementById("adminPanelModal");
+      if (adminModal && !adminModal.classList.contains("hidden")) {
+        updateDbModeBadge();
+        renderAdminBookings();
+        renderAdminLocks();
+        renderAdminTours();
+        renderAdminHorses();
+        renderAdminStays();
+      }
+    }
+
+    function closeMobileMenu() {
+      const mm = document.getElementById("mobileMenu");
+      if (mm) mm.classList.add("hidden");
+    }
+
+    // ==================== INITIALIZATION & EVENT LISTENERS ====================
+    function initApp() {
+      // Language Toggle
+      const langBtn = document.getElementById("langToggleBtn");
+      if (langBtn) {
+        langBtn.addEventListener("click", () => {
+          currentLang = currentLang === "ka" ? "en" : "ka";
+          applyTranslations();
+        });
+      }
+
+      // Mobile Navigation Drawer
+      const mmBtn = document.getElementById("mobileMenuBtn");
+      const mm = document.getElementById("mobileMenu");
+      if (mmBtn && mm) {
+        mmBtn.addEventListener("click", () => mm.classList.toggle("hidden"));
+        document.querySelectorAll(".mobile-link").forEach(link => {
+          link.addEventListener("click", closeMobileMenu);
+        });
+      }
+
+      // Tour Mode Switch
+      document.querySelectorAll(".tour-mode-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          tourOfferMode = btn.dataset.tourMode;
+          renderTours();
+        });
+      });
+
+      // Horse Mode Switch
+      document.querySelectorAll(".horse-mode-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          horseOfferMode = btn.dataset.horseMode;
+          renderHorses();
+        });
+      });
+
+      // Horse Calculator Events
+      const horseCalcRoute = document.getElementById("horseCalcRoute");
+      const horseCalcRiders = document.getElementById("horseCalcRiders");
+      const horseCalcBookBtn = document.getElementById("horseCalcBookBtn");
+      if (horseCalcRoute) horseCalcRoute.addEventListener("change", updateHorseCalculator);
+      if (horseCalcRiders) horseCalcRiders.addEventListener("input", updateHorseCalculator);
+      if (horseCalcBookBtn) {
+        horseCalcBookBtn.addEventListener("click", () => {
+          const riders = Math.max(1, Number(horseCalcRiders.value) || 1);
+          const mode = riders >= 3 ? "group" : "private";
+          openBookingForHorse(horseCalcRoute.value, mode, riders);
+        });
+      }
+
+      // Stays Filter
+      document.querySelectorAll(".stay-filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          stayFilter = btn.dataset.stayFilter;
+          renderStays();
+        });
+      });
+
+      // Booking Modal Generic Pickers & Live Price Updates
+      const catSelect = document.getElementById("bookingCategorySelect");
+      const itemSelect = document.getElementById("bookingItemSelect");
+      if (catSelect) {
+        catSelect.addEventListener("change", () => populateGenericItemSelect(catSelect.value));
+      }
+      if (itemSelect) {
+        itemSelect.addEventListener("change", () => applySelectedItemToBooking(catSelect.value, itemSelect.value));
+      }
+
+      ["bookOfferType", "bookGuests", "bookCheckIn", "bookCheckOut", "bookStayGuests"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("change", updateModalEstPrice);
+          el.addEventListener("input", updateModalEstPrice);
+        }
+      });
+
+      ["bookDate", "bookTime"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("change", updateModalLockState);
+          el.addEventListener("input", updateModalLockState);
+        }
+      });
+
+      // Admin Lock Form: Full-Day Checkbox Toggle & Submit
+      const lockAllDayEl = document.getElementById("lockAllDay");
+      const lockTimeWrap = document.getElementById("lockTimeRangeWrap");
+      if (lockAllDayEl && lockTimeWrap) {
+        lockAllDayEl.addEventListener("change", () => {
+          lockTimeWrap.classList.toggle("hidden", lockAllDayEl.checked);
+        });
+      }
+
+      const addLockForm = document.getElementById("addLockForm");
+      if (addLockForm) {
+        addLockForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const errEl = document.getElementById("lockFormError");
+          errEl.classList.add("hidden");
+
+          const targetVal = document.getElementById("lockTargetSelect").value || "all:all_tours";
+          const [targetType, targetId] = targetVal.split(":");
+          const startDate = document.getElementById("lockStartDate").value;
+          const endDate = document.getElementById("lockEndDate").value;
+          const allDay = document.getElementById("lockAllDay").checked;
+          const startTime = allDay ? "" : document.getElementById("lockStartTime").value;
+          const endTime = allDay ? "" : document.getElementById("lockEndTime").value;
+          const reason = document.getElementById("lockReason").value.trim();
+
+          if (!startDate || !endDate || endDate < startDate) {
+            errEl.textContent = t("admin.lockErrRange");
+            errEl.classList.remove("hidden");
+            return;
+          }
+          if (!allDay && startTime && endTime && endTime < startTime) {
+            errEl.textContent = t("admin.lockErrTime");
+            errEl.classList.remove("hidden");
+            return;
+          }
+
+          const newLock = {
+            id: "lock-" + Date.now(),
+            targetType,
+            targetId,
+            startDate,
+            endDate,
+            allDay,
+            startTime,
+            endTime,
+            reason
+          };
+
+          if (apiConnected) {
+            try {
+              const res = await apiFetch("/api/admin/locks", {
+                method: "POST",
+                body: JSON.stringify(newLock)
+              });
+              dbCache.locks.push(res.lock || newLock);
+            } catch (err) {
+              showToast(t("admin.error"));
+              return;
+            }
+          } else {
+            const locks = getLocks();
+            locks.push(newLock);
+            saveJSON(STORAGE_KEYS.locks, locks);
+          }
+
+          document.getElementById("lockReason").value = "";
+          renderAdminLocks();
+          renderTours();
+          renderHorses();
+          showToast(t("admin.added"));
+        });
+      }
+
+      // Booking Form Submit
+      const bookingForm = document.getElementById("bookingForm");
+      if (bookingForm) {
+        bookingForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const errEl = document.getElementById("bookingValidationError");
+          errEl.classList.add("hidden");
+
+          const isStay = activeBooking.category === "stay";
+          let nights = 0;
+          if (isStay) {
+            const ci = document.getElementById("bookCheckIn").value;
+            const co = document.getElementById("bookCheckOut").value;
+            nights = ci && co ? Math.round((new Date(co) - new Date(ci)) / (1000 * 60 * 60 * 24)) : 0;
+            if (!ci || !co || nights <= 0) {
+              errEl.textContent = t("form.errDates");
+              errEl.classList.remove("hidden");
+              return;
+            }
+          } else {
+            const chosenDate = document.getElementById("bookDate").value;
+            const chosenTime = document.getElementById("bookTime").value;
+            const conflict = findLockConflict(activeBooking.category, activeBooking.itemId, chosenDate, chosenTime);
+            if (conflict) {
+              updateModalLockState();
+              return;
+            }
+          }
+
+          const submitBtn = document.getElementById("bookingSubmitBtn");
+          submitBtn.disabled = true;
+
+          const bookingId = "GGT-" + Date.now().toString().slice(-6);
+          const booking = {
+            id: bookingId,
+            createdAt: new Date().toISOString(),
+            category: activeBooking.category,
+            itemId: activeBooking.itemId,
+            service: document.getElementById("bookServiceName").value.trim(),
+            offerType: isStay ? "stay" : document.getElementById("bookOfferType").value,
+            date: isStay ? "" : document.getElementById("bookDate").value,
+            time: isStay ? "" : (document.getElementById("bookTime").value || ""),
+            checkIn: isStay ? document.getElementById("bookCheckIn").value : "",
+            checkOut: isStay ? document.getElementById("bookCheckOut").value : "",
+            nights: nights,
+            guests: Number(isStay ? document.getElementById("bookStayGuests").value : document.getElementById("bookGuests").value) || 1,
+            price: document.getElementById("bookEstPrice").textContent,
+            formula: document.getElementById("bookFormulaText").textContent,
+            name: document.getElementById("bookName").value.trim(),
+            phone: document.getElementById("bookPhone").value.trim(),
+            email: document.getElementById("bookEmail").value.trim(),
+            notes: document.getElementById("bookNotes").value.trim(),
+            status: "new"
+          };
+
+          if (apiConnected) {
+            try {
+              const res = await apiFetch("/api/bookings", {
+                method: "POST",
+                body: JSON.stringify(booking)
+              });
+              if (res && res.booking) {
+                dbCache.bookings.unshift(res.booking);
+              }
+            } catch (err) {
+              submitBtn.disabled = false;
+              if (err.status === 409) {
+                await syncPublicDataFromServer();
+                updateModalLockState();
+                return;
+              }
+              showToast(t("admin.error"));
+              return;
+            }
+          } else {
+            const bookings = getBookings();
+            bookings.unshift(booking);
+            saveJSON(STORAGE_KEYS.bookings, bookings);
+
+            const settings = getSettings();
+            if (settings.scriptUrl && settings.scriptUrl.trim()) {
+              try {
+                await fetch(settings.scriptUrl.trim(), {
+                  method: "POST",
+                  mode: "no-cors",
+                  headers: { "Content-Type": "text/plain;charset=utf-8" },
+                  body: JSON.stringify(booking)
+                });
+              } catch (err) {
+                console.warn("Apps Script sync warning:", err);
+              }
+            }
+          }
+
+          submitBtn.disabled = false;
+          document.getElementById("bookingRefCode").textContent = bookingId;
+          bookingForm.reset();
+          bookingForm.classList.add("hidden");
+          document.getElementById("bookingSuccess").classList.remove("hidden");
+          showToast(t("form.successTitle"));
+        });
+      }
+
+      // Admin Login Submit
+      const authForm = document.getElementById("adminAuthForm");
+      if (authForm) {
+        authForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const inputPass = document.getElementById("adminPassInput").value;
+          if (apiConnected) {
+            try {
+              const data = await apiFetch("/api/admin/login", {
+                method: "POST",
+                body: JSON.stringify({ password: inputPass })
+              });
+              adminToken = data.token;
+              try { sessionStorage.setItem("ggt_admin_token", adminToken); } catch (err) {}
+              closeAdminAuth();
+              openAdminPanel();
+            } catch (err) {
+              document.getElementById("adminAuthError").classList.remove("hidden");
+            }
+            return;
+          }
+          if (inputPass === getAdminPass()) {
+            closeAdminAuth();
+            openAdminPanel();
+          } else {
+            document.getElementById("adminAuthError").classList.remove("hidden");
+          }
+        });
+      }
+
+      // Admin Tabs
+      document.querySelectorAll(".admin-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          pendingDeleteKey = null;
+          switchAdminTab(btn.dataset.atab);
+        });
+      });
+
+      // Add New Tour Form
+      const addTourForm = document.getElementById("addTourForm");
+      if (addTourForm) {
+        addTourForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const newTour = {
+            id: "tour-" + Date.now(),
+            titleKa: document.getElementById("newTourKa").value.trim(),
+            titleEn: document.getElementById("newTourEn").value.trim(),
+            descKa: "საავტორო მარშრუტი Go Georgia Tour-ისგან.",
+            descEn: "Signature itinerary by Go Georgia Tour.",
+            includesKa: "ტრანსპორტი, საწვავი, გიდი/მძღოლი, წყალი.",
+            includesEn: "Transport, fuel, guide/driver, water.",
+            durationKa: "1 დღე",
+            durationEn: "1 day",
+            privatePrice: Math.max(0, Number(document.getElementById("newTourPrivate").value) || 0),
+            groupPrice: Math.max(0, Number(document.getElementById("newTourGroup").value) || 0),
+            image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gergeti_Trinity_Church_and_Mt._Kazbeg_01.jpg?width=900"
+          };
+
+          if (apiConnected) {
+            try {
+              const res = await apiFetch("/api/admin/tours", {
+                method: "POST",
+                body: JSON.stringify(newTour)
+              });
+              dbCache.tours.push(res.tour || newTour);
+            } catch (err) {
+              showToast(t("admin.error"));
+              return;
+            }
+          } else {
+            const tours = getTours();
+            tours.push(newTour);
+            saveJSON(STORAGE_KEYS.tours, tours);
+          }
+
+          addTourForm.reset();
+          renderTours();
+          renderAdminTours();
+          showToast(t("admin.added"));
+        });
+      }
+
+      // Add New Stay Form
+      const addStayForm = document.getElementById("addStayForm");
+      if (addStayForm) {
+        addStayForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const newStay = {
+            id: "stay-" + Date.now(),
+            type: document.getElementById("newStayType").value,
+            locationKa: "ყაზბეგი",
+            locationEn: "Kazbegi",
+            titleKa: document.getElementById("newStayKa").value.trim(),
+            titleEn: document.getElementById("newStayEn").value.trim(),
+            descKa: "კომფორტული განთავსება მთის ხედებით.",
+            descEn: "Comfortable stay with mountain views.",
+            amenitiesKa: ["Wi-Fi", "მთის ხედი", "პარკინგი"],
+            amenitiesEn: ["Wi-Fi", "Mountain View", "Parking"],
+            maxGuests: Math.max(1, Number(document.getElementById("newStayGuests").value) || 2),
+            pricePerNight: Math.max(0, Number(document.getElementById("newStayPrice").value) || 0),
+            image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kazbegi,_Stepantsminda,_Georgia.jpg?width=900"
+          };
+
+          if (apiConnected) {
+            try {
+              const res = await apiFetch("/api/admin/stays", {
+                method: "POST",
+                body: JSON.stringify(newStay)
+              });
+              dbCache.stays.push(res.stay || newStay);
+            } catch (err) {
+              showToast(t("admin.error"));
+              return;
+            }
+          } else {
+            const stays = getStays();
+            stays.push(newStay);
+            saveJSON(STORAGE_KEYS.stays, stays);
+          }
+
+          addStayForm.reset();
+          renderStays();
+          renderAdminStays();
+          showToast(t("admin.added"));
+        });
+      }
+
+      // Admin Settings Form
+      const settingsForm = document.getElementById("adminSettingsForm");
+      if (settingsForm) {
+        settingsForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const email = document.getElementById("setEmail").value.trim() || SITE_CONFIG.email;
+          const heroImage = document.getElementById("setHeroImg").value.trim() || SITE_CONFIG.heroImage;
+          const scriptUrl = document.getElementById("setScriptUrl").value.trim();
+          const newPassword = document.getElementById("setPass").value.trim();
+
+          if (apiConnected) {
+            try {
+              const res = await apiFetch("/api/admin/settings", {
+                method: "PUT",
+                body: JSON.stringify({ email, heroImage, scriptUrl, newPassword })
+              });
+              dbCache.settings = res.settings || { email, heroImage, scriptUrl };
+            } catch (err) {
+              showToast(t("admin.error"));
+              return;
+            }
+          } else {
+            saveJSON(STORAGE_KEYS.settings, { email, heroImage, scriptUrl });
+            if (newPassword.length >= 4) {
+              try { localStorage.setItem(STORAGE_KEYS.adminPass, newPassword); } catch (err) {}
+            }
+          }
+
+          document.getElementById("setPass").value = "";
+          applySiteVisualSettings();
+          showToast(t("admin.saved"));
+        });
+      }
+
+      // Contact Modal Form Submit
+      const contactForm = document.getElementById("contactForm");
+      if (contactForm) {
+        contactForm.addEventListener("submit", async e => {
+          e.preventDefault();
+          const btn = document.getElementById("contactSubmitBtn");
+          if (btn) btn.disabled = true;
+
+          const inquiry = {
+            id: "MSG-" + Date.now().toString().slice(-6),
+            createdAt: new Date().toISOString(),
+            category: "inquiry",
+            service: currentLang === "ka" ? "შეტყობინება საიტიდან" : "Website Inquiry",
+            offerType: "contact",
+            date: todayISO(0),
+            time: "",
+            checkIn: "",
+            checkOut: "",
+            nights: 0,
+            guests: 1,
+            price: "—",
+            formula: "",
+            name: document.getElementById("contactName").value.trim(),
+            phone: document.getElementById("contactPhone").value.trim() || "—",
+            email: document.getElementById("contactEmail").value.trim(),
+            notes: document.getElementById("contactMessage").value.trim(),
+            status: "new"
+          };
+
+          if (apiConnected) {
+            try {
+              const res = await apiFetch("/api/bookings", {
+                method: "POST",
+                body: JSON.stringify(inquiry)
+              });
+              if (res && res.booking) dbCache.bookings.unshift(res.booking);
+            } catch (err) {
+              if (btn) btn.disabled = false;
+              showToast(t("admin.error"));
+              return;
+            }
+          } else {
+            const bookings = getBookings();
+            bookings.unshift(inquiry);
+            saveJSON(STORAGE_KEYS.bookings, bookings);
+
+            const settings = getSettings();
+            if (settings.scriptUrl && settings.scriptUrl.trim()) {
+              try {
+                await fetch(settings.scriptUrl.trim(), {
+                  method: "POST",
+                  mode: "no-cors",
+                  headers: { "Content-Type": "text/plain;charset=utf-8" },
+                  body: JSON.stringify(inquiry)
+                });
+              } catch (err) {
+                console.warn("Apps Script contact warning:", err);
+              }
+            }
+          }
+
+          if (btn) btn.disabled = false;
+          contactForm.reset();
+          contactForm.classList.add("hidden");
+          document.getElementById("contactSuccess").classList.remove("hidden");
+          showToast(t("contact.successTitle"));
+        });
+      }
+
+      // Close contact modal when clicking backdrop
+      const contactModalEl = document.getElementById("contactModal");
+      if (contactModalEl) {
+        contactModalEl.addEventListener("click", e => {
+          if (e.target === contactModalEl) closeContactModal();
+        });
+      }
+
+      // Escape key closes modals
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") {
+          closeBookingModal();
+          closeContactModal();
+          closeAdminAuth();
+          closeAdminPanel();
+        }
+      });
+
+      // Initial render + live PostgreSQL sync on Render
+      applyTranslations();
+      syncPublicDataFromServer();
+    }
+
+    document.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
